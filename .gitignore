@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[c]
+*.pyc
+*.pyo
+
+# Logs
+*.log
+firebase-debug.log
+
+# Pasta de scripts temporários de teste
+scripts/
+
+# OS
+.DS_Store
+Thumbs.db

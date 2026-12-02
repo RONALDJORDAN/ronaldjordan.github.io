@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6B25D6">
+
+  <title>Treinamento Interno — Setor Operacional</title>
+  <meta name="description"
+    content="Treinamento interno do Setor Operacional InnovEdu — POP, Diretrizes e Dúvidas, Mapeamento de Escolas Pão de Açúcar e considerações finais.">
+
+  <!--
+    =====================================================================
+    TREINAMENTO INTERNO · SETOR OPERACIONAL
+    Estrutura base para treinamento da equipe operacional.
+    =====================================================================
+
+    COMO EDITAR
+    - Cada <section> dentro de <article id="webslides"> é um slide.
+    - O índice usa os atributos data-title e data-section de cada section.
+    - Campos pendentes usam class="fill" e, quando útil, data-field="...".
+
+    ATALHOS
+    ← → navegar · F tela cheia · I índice · P imprimir · Esc fechar índice
+
+    BASE
+    - WebSlides 1.5.0 (assets/css/webslides.css e assets/js/webslides.js)
+    - Paleta e tipografia baseadas na identidade visual InnovEdu
+    =====================================================================
+  -->
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/webslides.css">
+  <link rel="stylesheet" href="assets/css/deck.css">
+</head>
+
+<body class="is-cover">
+
+  <!-- ================================================================
+       SPRITE DE ÍCONES
+       ================================================================ -->
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16M14 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24">
+      <path d="m15 18-6-6 6-6" />
+    </symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24">
+      <path d="m9 18 6-6-6-6" />
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1.5" />
+      <rect x="14" y="3" width="7" height="7" rx="1.5" />
+      <rect x="3" y="14" width="7" height="7" rx="1.5" />
+      <rect x="14" y="14" width="7" height="7" rx="1.5" />
+    </symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24">
+      <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M21 16v5h-5" />
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M16 3v4M8 3v4M3 11h18" />
+    </symbol>
+    <symbol id="i-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24">
+      <path d="M4 20V11M10 20V4M16 20v-6M22 20H2" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="m8 12 2.5 2.5L16 9" />
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24">
+      <path d="M12 3 2.5 20h19L12 3Z" />
+      <path d="M12 9v5M12 17h.01" />
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3" />
+      <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+      <path d="M16 5.5a3 3 0 0 1 0 5.8M18 20c0-2.6-1.2-4.9-3-6.3" />
+    </symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24">
+      <path d="M3 6h11v10H3z" />
+      <path d="M14 9h4l3 3v4h-7" />
+      <circle cx="7" cy="18" r="2" />
+      <circle cx="18" cy="18" r="2" />
+    </symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24">
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path d="M12 18h.01" />
+    </symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24">
+      <path d="M6 9V3h12v6" />
+      <rect x="3" y="9" width="18" height="8" rx="2" />
+      <path d="M6 17h12v4H6z" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />
+      <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24">
+      <path d="M5 21V4M5 4h11l-1.5 3L16 10H5" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+      <path d="m3 13 9 5 9-5" />
+      <path d="m3 17 9 5 9-5" />
+    </symbol>
+    <symbol id="i-map" viewBox="0 0 24 24">
+      <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24">
+      <rect x="5" y="4" width="14" height="17" rx="2" />
+      <path d="M9 4V2h6v2M9 9h6M9 13h6M9 17h4" />
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M21 12a9 9 0 1 1-3-6.7" />
+      <path d="M21 4v5h-5" />
+    </symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24">
+      <path d="M2 8.5a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 15.5a6 6 0 0 1 7 0" />
+      <circle cx="12" cy="19" r="1" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-package" viewBox="0 0 24 24">
+      <path d="m12 3 9 5v8l-9 5-9-5V8l9-5Z" />
+      <path d="m3 8 9 5 9-5M12 13v8" />
+    </symbol>
+    <symbol id="i-school" viewBox="0 0 24 24">
+      <path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 11h.01M15 11h.01" />
+    </symbol>
+    <symbol id="i-lab" viewBox="0 0 24 24">
+      <path d="M3 5h18v14H3zM6 8h12v2H6zM6 12h12v2H6zM6 16h12v2H6z" />
+      <circle cx="18" cy="20" r="2" />
+    </symbol>
+    <symbol id="i-beaker" viewBox="0 0 24 24">
+      <path d="M8 4h8l1 16H7zM10 8h4v2h-4zM10 12h4v2h-4z" />
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 24 24">
+      <path d="M6 3h8l4 4v14H6z" />
+      <path d="M14 3v5h5M9 12h6M9 16h6" />
+    </symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24">
+      <rect x="3" y="7" width="16" height="10" rx="2" />
+      <path d="M21 10v4" />
+      <path d="M6 10h6v4H6z" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="2" />
+      <path
+        d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.5 4.5a10.6 10.6 0 0 0 0 15M19.5 4.5a10.6 10.6 0 0 1 0 15" />
+    </symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24">
+      <rect x="3" y="7" width="18" height="13" rx="2" />
+      <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18" />
+    </symbol>
+  </svg>  <!-- ================================================================
+       CHROME FIXO · CABEÇALHO / RODAPÉ / PROGRESSO
+       ================================================================ -->
+  <div class="deck-header" aria-hidden="true">
+    <div class="deck-brand">
+      <span class="deck-brand-mark">InnovEdu</span>
+      <span class="deck-brand-sep"></span>
+      <span class="deck-brand-text">Treinamento Interno</span>
+    </div>
+    <span class="deck-period">Setor Operacional</span>
+  </div>
+
+  <main role="main">
+    <article id="webslides">
+
+      <section class="slide slide--cover slide--dark" data-theme="dark" data-title="Capa" data-section="Abertura">
+        <span class="cover-glow" aria-hidden="true"></span>
+        <span class="cover-grid" aria-hidden="true"></span>
+        <span class="cover-watermark" aria-hidden="true">TI</span>
+
+        <div class="wrap cover-wrap">
+          <div class="cover-top">
+            <div class="cover-brand">
+              <span class="cover-brand-mark">InnovEdu</span>
+              <span class="cover-brand-sub">Soluções Educativas</span>
+            </div>
+            <span class="cover-year">Treinamento interno · 2026/27</span>
+          </div>
+
+          <div class="cover-main">
+            <p class="cover-eyebrow">Treinamento interno · Setor Operacional</p>
+            <h1>Treinamento<br><span class="grad-text">operacional</span></h1>
+            <p class="cover-period">
+              Módulo 1 · POP <span class="sep">·</span> Módulo 2 · Diretrizes e Dúvidas <span class="sep">·</span> Módulo 3 · Mapeamento
+            </p>
+            <p class="cover-desc">
+              Formação da equipe do Setor Operacional · InnovEdu<br>
+              Processos, diretrizes internas e logística de aplicação nas escolas.
+            </p>
+            <button class="btn btn--brand cover-cta" type="button" onclick="window.ws && window.ws.goNext()">
+              Iniciar o treinamento
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </button>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-meta">
+              <div><strong>Versão</strong>Estrutura base · v1.0</div>
+              <div><strong>Atualização</strong>Novembro de 2026</div>
+            </div>
+            <div class="cover-hint">
+              <kbd>←</kbd><kbd>→</kbd> navegar
+              <span class="hint-sep"></span>
+              <kbd>F</kbd> tela cheia
+              <span class="hint-sep"></span>
+              <kbd>I</kbd> índice
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--paper" data-title="O que você precisa dominar" data-section="Abertura">
+        <div class="wrap">
+          <div class="slide-head">
+            <p class="kicker">02 · Abertura</p>
+            <h2>O que você precisa dominar.</h2>
+            <p class="lead">Ao final dos três módulos, você deve sair com o POP na mão e clareza para decidir em campo — sem depender de memória ou improviso.</p>
+          </div>
+          <div class="cols-3">
+            <article class="card">
+              <span class="icon-box icon-box--brand pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-clipboard"></use>
+                </svg></span>
+              <h3>Execução do POP</h3>
+              <p>Do recebimento da demanda à sincronização: impresso, tablets e protocolo de campo.</p>
+              <div class="card-tags"><span class="pill pill--brand">Prática de campo</span></div>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--teal pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-shield"></use>
+                </svg></span>
+              <h3>Resolução de problemas</h3>
+              <p>Conhecer os alicerces, as respostas padronizadas e o caminho correto para escalar.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--amber pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-truck"></use>
+                </svg></span>
+              <h3>Logística de aplicação</h3>
+              <p>Mapear as escolas de Pão de Açúcar e organizar a operação de ponta a ponta.</p>
+            </article>
+          </div>
+          <div class="callout callout--brand">
+            <span class="callout-icon"><svg class="icon" aria-hidden="true">
+                <use href="#i-clipboard"></use>
+              </svg></span>
+            <div><strong>Formato do treinamento</strong>
+              <p>Módulo 1 · POP (8 slides) → Módulo 2 · Diretrizes e Dúvidas (5 slides) → Módulo 3 · Mapeamento (4 slides). Checkpoints ao final de cada módulo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--dark" data-theme="dark" data-title="Módulo 1 · POP" data-section="Módulo 1">
+        <span class="module-glow" aria-hidden="true"></span>
+        <div class="wrap module-wrap">
+          <div class="module-head">
+            <p class="kicker">Módulo 01</p>
+            <h2>POP — Processos Operacionais Padrão</h2>
+            <p class="lead">Padronização dos procedimentos para aplicação de avaliações em Pão de Açúcar.</p>
+          </div>
+          <p class="module-author">POP InnovEdu · Kristhofee Felipe Ferreira da Silva</p>
+          <div class="module-cards module-cards--3">
+            <article class="module-card">
+              <span class="module-card-num">1</span>
+              <h3>Preparação</h3>
+              <p class="module-card-meta">Triagem · produção · kits · tablets · reserva</p>
+            </article>
+            <article class="module-card">
+              <span class="module-card-num">2</span>
+              <h3>Protocolo de campo</h3>
+              <p class="module-card-meta">Crachás · rádios · Starlink · checklist final</p>
+            </article>
+            <article class="module-card">
+              <span class="module-card-num">3</span>
+              <h3>Aplicação e conduta</h3>
+              <p class="module-card-meta">Pré-aplicação · durante · encerramento e sincronização</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--dark" data-theme="dark" data-title="Módulo 2 · Diretrizes e Dúvidas"
+        data-section="Módulo 2">
+        <span class="module-glow" aria-hidden="true"></span>
+        <div class="wrap module-wrap">
+          <div class="module-head">
+            <p class="kicker">Módulo 02</p>
+            <h2>Diretrizes e Dúvidas</h2>
+            <p class="lead">Os alicerces que sustentam a operação, as respostas padronizadas e o caminho correto para escalar o que foge do POP.</p>
+          </div>
+          <p class="module-author">Setor Operacional · InnovEdu</p>
+          <div class="module-cards module-cards--3">
+            <article class="module-card">
+              <span class="module-card-num">1</span>
+              <h3>Alicerces internos</h3>
+              <p class="module-card-meta">As regras-base que valem em qualquer escola</p>
+            </article>
+            <article class="module-card">
+              <span class="module-card-num">2</span>
+              <h3>Dúvidas frequentes</h3>
+              <p class="module-card-meta">Respostas padronizadas para o campo</p>
+            </article>
+            <article class="module-card">
+              <span class="module-card-num">3</span>
+              <h3>Escalação e conduta</h3>
+              <p class="module-card-meta">Quando parar, a quem recorrer e como agir</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--dark" data-theme="dark" data-title="Módulo 3 · Mapeamento" data-section="Módulo 3">
+        <span class="module-glow" aria-hidden="true"></span>
+        <div class="wrap module-wrap">
+          <div class="module-head">
+            <p class="kicker">Módulo 03</p>
+            <h2>Mapeamento</h2>
+            <p class="lead">Escolas de Pão de Açúcar e logística da própria aplicação: o que precisa estar definido antes da saída e conferido na volta.</p>
+          </div>
+          <p class="module-author">Aplicação presencial · 14 a 18 de dezembro de 2026</p>
+          <div class="module-cards module-cards--2">
+            <article class="module-card">
+              <span class="module-card-num">1</span>
+              <h3>Escolas de Pão de Açúcar</h3>
+              <p class="module-card-meta">Unidades, turmas, modalidade e regras de acesso</p>
+            </article>
+            <article class="module-card">
+              <span class="module-card-num">2</span>
+              <h3>Logística da aplicação</h3>
+              <p class="module-card-meta">Linha do tempo, kit de campo e checklist de bolso</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+        </article>
+  </main>
+
+  <!-- ================================================================
+       CHROME FIXO · RODAPÉ / CONTROLES / PROGRESSO
+       ================================================================ -->
+  <div class="deck-footer">
+    <span class="deck-footer-note">InnovEdu · Treinamento interno — Setor Operacional</span>
+    <div class="deck-controls">
+      <button class="deck-btn" id="deck-index-btn" type="button" aria-label="Abrir índice" title="Índice (I)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-grid"></use>
+        </svg>
+      </button>
+      <button class="deck-btn" id="deck-print-btn" type="button" aria-label="Imprimir apresentação"
+        title="Imprimir (P)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-printer"></use>
+        </svg>
+      </button>
+      <button class="deck-btn" id="deck-fullscreen-btn" type="button" aria-label="Alternar tela cheia"
+        title="Tela cheia (F)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-expand"></use>
+        </svg>
+      </button>
+      <span class="deck-sep" aria-hidden="true"></span>
+      <button class="deck-btn deck-btn--nav" id="deck-prev" type="button" aria-label="Slide anterior"
+        title="Anterior (←)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-chevron-left"></use>
+        </svg>
+      </button>
+      <span class="deck-count" aria-live="polite"><span id="deck-current">01</span><span class="sep">/</span><span
+          id="deck-total">05</span></span>
+      <button class="deck-btn deck-btn--nav" id="deck-next" type="button" aria-label="Próximo slide"
+        title="Próximo (→)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-chevron-right"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="deck-progress" aria-hidden="true"><span id="deck-progress-bar"></span></div>
+
+  <!-- ================================================================
+       ÍNDICE / ATALHOS
+       ================================================================ -->
+  <div class="deck-index" id="deck-index" aria-hidden="true">
+    <div class="deck-index-backdrop" data-close-index></div>
+    <div class="deck-index-panel" role="dialog" aria-modal="true" aria-label="Índice da apresentação">
+      <div class="deck-index-head">
+        <div>
+          <p class="kicker">Navegação</p>
+          <h3>Índice do treinamento</h3>
+        </div>
+        <button class="deck-index-close" type="button" data-close-index aria-label="Fechar índice">×</button>
+      </div>
+      <div class="deck-index-grid" id="deck-index-grid"></div>
+      <div class="deck-index-foot">
+        <span><kbd>←</kbd><kbd>→</kbd> navegar</span>
+        <span><kbd>F</kbd> tela cheia</span>
+        <span><kbd>I</kbd> índice</span>
+        <span><kbd>P</kbd> imprimir</span>
+        <span><kbd>Esc</kbd> fechar</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/webslides.js"></script>
+  <script src="assets/js/deck.js"></script>
+</body>
+
+</html>
