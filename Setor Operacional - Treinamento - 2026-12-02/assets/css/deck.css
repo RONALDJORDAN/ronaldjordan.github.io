@@ -5819,9 +5819,10 @@ html.fullscreen .module-cover .cover-main h1 {
 
 .shift-tech {
   display: block;
-  font-size: .8rem;
+  font-size: 1rem;
+  font-weight: 700;
   line-height: 1.35;
-  color: var(--muted-2);
+  color: var(--ink);
 }
 
 .m3-note {
