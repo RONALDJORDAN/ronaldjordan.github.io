@@ -40,8 +40,9 @@
 
 | Apresentação | Pasta | Slides | Descrição |
 |-------------|-------|--------|-----------|
-| **Treinamento Interno** | `Setor Operacional - Treinamento - 2026-12-02/` | 15 | POP, Diretrizes e Dúvidas, Mapeamento de escolas |
+| **Treinamento Interno** | `Setor Operacional - Treinamento - 2026-12-02/` | 40 | POP, Diretrizes e Dúvidas, Mapeamento completo (dias + 19 escolas) |
 | **Planejamento Trimestral (POP)** | `Setor Operacional - POP - Apresentação - 2026-11-09/` | 17 | 5 pilares operacionais, POP detalhado, calendário |
+| **Mapa Interativo** | `Setor Operacional - Treinamento - 2026-12-02/mapa/` | 1 | Leaflet/OSM · 19 escolas numeradas · rotas da Pousada Belvedere · filtro/busca |
 
 ### Estrutura de cada pasta
 
@@ -81,11 +82,17 @@ Formação da equipe operacional para aplicação em campo nas escolas de **Pão
 |--------|------|--------|
 | **Módulo 1** | Processos Operacionais Padrão (POP) | 10 |
 | **Módulo 2** | Diretrizes e Dúvidas | 2 |
-| **Módulo 3** | Mapeamento de Escolas / Logística | 2 |
+| **Módulo 3** | Mapeamento de Escolas / Logística | 28 |
+|  | &nbsp;&nbsp;3.1–3.4 Dias (07, 09, 10, 11/12) | 4 |
+|  | &nbsp;&nbsp;3.5–3.23 Escolas (19 páginas c/ mapa/rota) | 19 |
+|  | &nbsp;&nbsp;Capa M3 | 1 |
+|  | &nbsp;&nbsp;Fechamento | 1 |
 
-**Cobertura:** 19 escolas · 147 turmas · 3.078 alunos · 4 dias de aplicação (07, 09, 10, 11/12)
+**Cobertura:** 19 escolas · 147 turmas · 3.078 alunos · 4 dias de aplicação (07, 09, 10, 11/12) · Mapa interativo com rotas da Pousada Belvedere
 
 **Mapa do Módulo 1 (10 páginas):** 1.1 O que vamos fazer e onde · 1.2 Kit do técnico · 1.3 Responsabilidades do técnico Innov · 1.4 Pré-avaliação · 1.5 Durante a avaliação · 1.6 Pós-avaliação · 1.7 Envio obrigatório dos dados · 1.8 Comunicação e ocorrências · 1.9 Checklist · 1.10 Erros que não podemos cometer.
+
+**Mapa do Módulo 3 (28 páginas):** Capa · 3.1 Dia 1 (07/12) · 3.2 Dia 2 (09/12) · 3.3 Dia 3 (10/12) · 3.4 Dia 4 (11/12) — cada dia com tabelas separadas **Manhã / Tarde** e técnicos responsáveis · 3.5–3.23 uma página por escola (19) com mapa Google Maps incorporado, rota da Pousada Belvedere, distância, tempo e equipe.
 
 ---
 
@@ -161,6 +168,7 @@ python scripts/build_deck.py --watch
 
 | Versão | Data | Alterações |
 |--------|------|------------|
+| `1.5.0` | Dez/2026 | **Módulo 3 completo:** 4 páginas de dia (manhã/tarde + técnicos) + 19 páginas por escola com mapa/rota/distância/tempo + pasta `mapa/` com mapa interativo Leaflet (19 marcadores numerados, rotas da Pousada Belvedere, filtro/busca). Coordenadas validadas em 2+ fontes (BuscaEscola, Cidades.io, OSM, Google Maps). |
 | `1.4.0` | Dez/2026 | Módulo 1 reestruturado em 10 páginas: responsabilidades do técnico, envio obrigatório dos dados, comunicação e checklist |
 | `1.3.0` | Dez/2026 | Módulo 1 do treinamento desdobrado em 8 páginas (POP, tablets, aplicação) |
 | `1.2.0` | Dez/2026 | Treinamento organizado em seções (`sections/`) com script de build |
