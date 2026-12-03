@@ -2166,6 +2166,7 @@ kbd {
 /* Cards numerados de erro, regra e FAQ */
 .error-grid { counter-reset: error; }
 .rule-grid { counter-reset: rule; }
+.faq-grid { gap: 1rem; }
 
 .error-card,
 .rule-card,
@@ -2285,7 +2286,170 @@ kbd {
 
 .faq-card strong { color: var(--ink); }
 
+/* --------------------------------------------------------------------------
+   MÓDULO 2 · Regras por aplicação / Comunicação e escalação
+   -------------------------------------------------------------------------- */
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.app-card {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.app-head {
+  display: flex;
+  align-items: flex-start;
+  gap: .9rem;
+  margin-bottom: 1rem;
+  padding-bottom: .8rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.app-icon {
+  flex: 0 0 auto;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 10px;
+  background: var(--brand-light);
+  color: var(--brand-dark);
+  font-size: 1.3rem;
+  display: grid;
+  place-items: center;
+}
+
+.app-head h3 {
+  margin: 0 0 .15rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+}
+
+.app-sub {
+  margin: 0;
+  font-size: .9rem;
+  color: var(--muted);
+}
+
+.app-rules {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+}
+
+.app-rules li {
+  font-size: .98rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.app-rules li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.app-rules strong {
+  color: var(--ink);
+}
+
+/* Flow / Escalação */
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.flow-card {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.flow-head {
+  display: flex;
+  align-items: flex-start;
+  gap: .9rem;
+  margin-bottom: 1rem;
+  padding-bottom: .8rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.flow-num {
+  flex: 0 0 auto;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 10px;
+  background: var(--brand);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+
+.flow-head h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+}
+
+.flow-card > p {
+  margin: 0 0 .7rem;
+  font-size: .98rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.flow-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+}
+
+.flow-list li {
+  font-size: .95rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.flow-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.flow-list strong { color: var(--ink); }
+
 @media (max-width: 900px) {
+  .app-grid,
+  .flow-grid {
+    grid-template-columns: 1fr;
+  }
   .checklist {
     grid-template-columns: 1fr;
   }
@@ -4995,9 +5159,15 @@ html.fullscreen .module-cover .cover-main h1 {
   max-width: 1020px;
 }
 
+.module-cards--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1200px;
+}
+
 @media (max-width: 900px) {
   .module-cards--2,
-  .module-cards--3 {
+  .module-cards--3,
+  .module-cards--4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: none;
   }
@@ -5021,7 +5191,8 @@ html.fullscreen .module-cover .cover-main h1 {
 
 @media (max-width: 480px) {
   .module-cards--2,
-  .module-cards--3 {
+  .module-cards--3,
+  .module-cards--4 {
     grid-template-columns: 1fr;
   }
 }
