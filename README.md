@@ -1,213 +1,192 @@
-# InnovEdu — Setor Operacional
+<div align="center">
 
-**Planejamento de Processos Operacionais — POP** e **Treinamento Interno**
+# 🎓 InnovEdu — Setor Operacional
 
-[![Setor: Operacional](https://img.shields.io/badge/setor-operacional-blue.svg)](https://github.com)
-[![Ferramenta base: WebSlides 1.5.0](https://img.shields.io/badge/WebSlides-1.5.0-purple.svg)](https://webslides.tv/)
+**Central de Recursos Operacionais (CRO)** · Apresentações WebSlides para gestão de avaliações impressas e digitais
+
+[![Setor: Operacional](https://img.shields.io/badge/setor-operacional-blue.svg)](https://github.com/RONALDJORDAN/apreseta-o-operacional)
+[![Ferramenta: WebSlides 1.5.0](https://img.shields.io/badge/WebSlides-1.5.0-6B25D6.svg)](https://webslides.tv/)
 [![Licença: MIT](https://img.shields.io/badge/licença-MIT-green.svg)](LICENSE)
-[![Status: ativo](https://img.shields.io/badge/status-ativo-green.svg)](https://github.com)
+[![Status: ativo](https://img.shields.io/badge/status-ativo-brightgreen.svg)](https://github.com/RONALDJORDAN/apreseta-o-operacional)
+[![Última atualização](https://img.shields.io/badge/atualizado-Dez%2F2026-orange.svg)](https://github.com/RONALDJORDAN/apreseta-o-operacional/commits/main)
 
 ---
 
-## 📋 Identificação
+![Capa](assets/logo.PNG)
 
-| Campo | Valor |
-|-------|-------|
-| **Organização** | InnovEdu |
-| **Setor** | Operacional |
-| **Ferramenta base** | WebSlides 1.5.0 (HTML/CSS/JS, licença MIT) |
-| **Ciclo de referência** | Novembro/2026 a Janeiro/2027 |
-| **Escopo** | Avaliações impressas e digitais — redes municipais de ensino |
+**Ciclo de referência:** Novembro 2026 – Janeiro 2027  
+**Escopo:** Avaliações impressas e digitais · Redes municipais de ensino  
+**Stack:** HTML · CSS · JavaScript · WebSlides 1.5.0 (MIT)
+
+</div>
+
+---
+
+## 📑 Índice
+
+- [🗂️ Apresentações](#-apresentações)
+- [🚀 Acesso Rápido](#-acesso-rápido)
+- [🎯 Sobre](#-sobre-as-apresentações)
+- [🛠️ Edição](#-edição-por-seções-treinamento-interno)
+- [⌨️ Atalhos](#-atalhos-de-teclado)
+- [📄 Exportar PDF](#-exportar-para-pdf)
+- [🎨 Personalização](#-personalização)
+- [📊 Versionamento](#-versionamento-e-changelog)
+- [📚 Créditos](#-base-e-créditos)
 
 ---
 
 ## 🗂️ Apresentações
 
-Cada apresentação fica em sua própria pasta, nomeada com o padrão:
+| Apresentação | Pasta | Slides | Descrição |
+|-------------|-------|--------|-----------|
+| **Treinamento Interno** | `Setor Operacional - Treinamento - 2026-12-02/` | 15 | POP, Diretrizes e Dúvidas, Mapeamento de escolas |
+| **Planejamento Trimestral (POP)** | `Setor Operacional - POP - Apresentação - 2026-11-09/` | 17 | 5 pilares operacionais, POP detalhado, calendário |
+
+### Estrutura de cada pasta
 
 ```
-Setor Operacional - <Nome> - AAAA-MM-DD
+Setor Operacional - <Nome> - AAAA-MM-DD/
+├── index.html              # Apresentação completa (abre direto no navegador)
+├── assets/                 # CSS, JS, imagens
+│   ├── css/deck.css       # Tokens de cor + estilos customizados
+│   ├── js/                # WebSlides + controllers
+│   └── img/               # Capas, favicon
+├── sections/               # (Treinamento) 1 arquivo por slide
+└── index.template.html    # (Treinamento) Casca do deck
 ```
-
-### Pastas de apresentação
-
-| Pasta | Descrição | Slides |
-|-------|-----------|--------|
-| `Setor Operacional - POP - Apresentação - 2026-11-09/` | Planejamento trimestral POP (ciclo 4) | 24 slides |
-| `Setor Operacional - Treinamento - 2026-12-02/` | Treinamento interno — POP, Diretrizes e Dúvidas, Mapeamento | 13 slides |
-
-### Conteúdo de cada pasta de apresentação
-
-| Arquivo/Pasta | Função |
-|---------------|--------|
-| `index.html` | Apresentação HTML com todos os slides (no Treinamento, é gerado) |
-| `index.template.html` | *(Treinamento)* Casca do deck: head, ícones, cabeçalho, rodapé e índice |
-| `sections/` | *(Treinamento)* Um arquivo `.html` por slide |
-| `assets/` | CSS, JS e imagens da apresentação |
 
 ---
 
-## 🎯 Sobre as apresentações
+## 🚀 Acesso Rápido
 
-**POP — Planejamento trimestral (Nov/2026 a Jan/2027)**
+> **Navegador apenas** — sem servidor, build ou instalação.
 
-Apresentação principal do planejamento operacional do Setor Operacional da InnovEdu, organizada em módulos: definição do setor, preparação & logística, tablets, TACE, laboratórios móveis, suporte tecnológico, atendimento municipal, POP (procedimentos operacionais padrão), planejamento trimestral e encerramento.
+| Ação | Link |
+|------|------|
+| 🎓 **Abrir Treinamento Interno** | [Setor Operacional - Treinamento - 2026-12-02/index.html](Setor%20Operacional%20-%20Treinamento%20-%202026-12-02/index.html) |
+| 📅 **Abrir Planejamento Trimestral** | [Setor Operacional - POP - Apresentação - 2026-11-09/index.html](Setor%20Operacional%20-%20POP%20-%20Apresenta%C3%A7%C3%A3o%20-%202026-11-09/index.html) |
+| 🏠 **Página inicial (CRO)** | [index.html](index.html) |
 
-**Treinamento Interno — Setor Operacional**
-
-Apresentação de treinamento da equipe do Setor Operacional, composta por:
-- Capa principal: Rumo à Pão de Açúcar
-- Visão geral: O que você precisa dominar
-- Capa do Módulo 1 — Processos Operacionais Padrão (POP)
-- 1.1 O que vamos fazer e onde
-- 1.2 Provas em tablets
-- Configuração e provisionamento dos dispositivos
-- Redimensionamento e reserva de equipamentos
-- Protocolo de preparação geral e suporte logístico
-- Aplicação e conduta técnica — pré-aplicação
-- Aplicação e conduta técnica — durante a aplicação
-- Aplicação e conduta técnica — pós-aplicação
-- Capa do Módulo 2 — Diretrizes e Dúvidas
-- Capa do Módulo 3 — Mapeamento de escolas e logística
-
-Não há dependências de servidor, build ou instalação: basta abrir o `index.html` no navegador.
+> Abra os arquivos `.html` diretamente no Chrome/Edge/Firefox (`Ctrl+O` → selecione o arquivo).
 
 ---
 
-## 🧩 Edição por seções (Treinamento Interno)
+## 🎯 Sobre as Apresentações
 
-O `index.html` do Treinamento Interno é **gerado** a partir de duas partes:
+### 🎓 Treinamento Interno — Setor Operacional
+Formação da equipe operacional para aplicação em campo nas escolas de **Pão de Açúcar**.
 
-- `index.template.html` — casca fixa do deck (head, ícones, cabeçalho, rodapé e índice)
-- `sections/NN-nome.html` — um arquivo por slide, com a `<section>` daquela página
+| Módulo | Tema | Slides |
+|--------|------|--------|
+| **Módulo 1** | Processos Operacionais Padrão (POP) | 10 |
+| **Módulo 2** | Diretrizes e Dúvidas | 2 |
+| **Módulo 3** | Mapeamento de Escolas / Logística | 2 |
 
-Para alterar um slide, edite apenas o arquivo da seção correspondente e rode, na raiz do projeto:
+**Cobertura:** 19 escolas · 147 turmas · 3.078 alunos · 4 dias de aplicação (07, 09, 10, 11/12)
+
+**Mapa do Módulo 1 (10 páginas):** 1.1 O que vamos fazer e onde · 1.2 Kit do técnico · 1.3 Responsabilidades do técnico Innov · 1.4 Pré-avaliação · 1.5 Durante a avaliação · 1.6 Pós-avaliação · 1.7 Envio obrigatório dos dados · 1.8 Comunicação e ocorrências · 1.9 Checklist · 1.10 Erros que não podemos cometer.
+
+---
+
+### 📅 Planejamento Trimestral — POP (Nov/2026 a Jan/2027)
+Visão operacional completa do Setor Operacional da InnovEdu.
+
+| Pilar | Descrição |
+|-------|-----------|
+| **1. Preparação & Logística** | Materiais didáticos impressos: recebimento, conferência, kits, distribuição |
+| **2. Tablets & TACE** | Gestão de 465/600 tablets, homologação, automação com TACE |
+| **3. Laboratórios Móveis** | Montagem, configuração, entrega, suporte presencial/bancada |
+| **4. Suporte Tecnológico** | Intervenções de sistema, desenvolvimento sob demanda |
+| **5. Atendimento Municipal** | Canal direto, triagem de chamados, relatórios e BI |
+
+---
+
+## 🛠️ Edição por Seções (Treinamento Interno)
+
+O `index.html` é **gerado** a partir de:
+- `index.template.html` — casca fixa (head, ícones, cabeçalho, rodapé, índice)
+- `sections/NN-nome.html` — um arquivo por slide
 
 ```bash
+# Editar um slide → altere o arquivo em sections/
+# Depois rode o build:
 python scripts/build_deck.py
-```
 
-A ordem dos slides é a ordem alfabética dos arquivos em `sections/`. Para reordenar, renomeie os arquivos (ex.: `03-...` → `30-...`). Para remontar automaticamente a cada alteração:
-
-```bash
+# Watch mode (rebuild automático):
 python scripts/build_deck.py --watch
 ```
 
-O `index.html` continua sendo um arquivo único e abre direto no navegador — não é preciso servidor.
+> A ordem dos slides = ordem alfabética dos arquivos em `sections/`. Para reordenar, renomeie (ex.: `03-...` → `30-...`).
 
 ---
 
-## 🚀 Como abrir e apresentar
-
-1. Abra o arquivo **`index.html`** no navegador (Chrome, Edge ou Firefox).
-2. Não é necessário instalar nada nem rodar servidor local.
-3. Para apresentar em tela cheia, pressione **`F`**.
-4. Para navegar, use as setas do teclado, swipe em telas de toque ou os botões na tela.
-
-### Atalhos de teclado
+## ⌨️ Atalhos de Teclado
 
 | Tecla | Ação |
 |-------|------|
-| `←` / `→` | Navegar entre os slides (anterior / próximo) |
-| `F` | Alternar tela cheia |
-| `I` | Abrir/fechar o índice navegável |
-| `P` | Imprimir / exportar para PDF |
-| `Esc` | Fechar o índice |
-
----
-
-## 🛠️ Ferramenta base — WebSlides 1.5.0
-
-O motor dessas apresentações é o **WebSlides 1.5.0**, uma biblioteca open source (licença MIT) para criar apresentações, landings e longforms em HTML.
-
-- Funciona direto no navegador, sem servidor nem build
-- Navegação por teclado, swipe e botões na tela
-- Índice automático, contador de slides e barra de progresso
-- Suporte a tela cheia (`F`) e exportação para PDF (`P`)
-- Estilização via CSS com tokens centralizados em `assets/css/deck.css`
-
-Referência oficial: [webslides.tv](https://webslides.tv/)
-
----
-
-## ✅ O que já está pronto
-
-- ✅ Apresentação POP com 24 slides e hierarquia visual
-- ✅ Apresentação de treinamento interno com 13 slides
-- ✅ Treinamento organizado em seções reutilizáveis (`sections/`) com build automático
-- ✅ Navegação por teclado, swipe e botões de controle
-- ✅ Barra de progresso e contador de slides
-- ✅ Índice navegável gerado automaticamente a partir de `data-title` / `data-section`
-- ✅ Tema claro/escuro automático conforme o slide
-- ✅ Layout responsivo (desktop, tablet e celular)
-- ✅ Estilos de impressão para exportação em PDF (A4 paisagem)
-- ✅ Tokens de cor centralizados em `assets/css/deck.css`
+| `←` / `→` | Slide anterior / próximo |
+| `F` | Tela cheia |
+| `I` | Abrir/fechar índice |
+| `P` | Imprimir / Exportar PDF |
+| `Esc` | Fechar índice |
 
 ---
 
 ## 📄 Exportar para PDF
 
-1. Abra o `index.html` no navegador.
-2. Pressione **`P`** ou use o botão de impressão no rodapé.
-3. No destino, escolha **Salvar como PDF**.
-4. Use o formato **A4 paisagem** e ative a opção **Gráficos de fundo**.
-5. Cada slide ocupa uma página do PDF.
+1. Abra o `index.html` no navegador
+2. Pressione **`P`** ou use o botão de impressão no rodapé
+3. Destino: **Salvar como PDF**
+4. Formato: **A4 paisagem**
+5. ✅ Ative **Gráficos de fundo**
+6. Cada slide = 1 página do PDF
 
 ---
 
 ## 🎨 Personalização
 
-- **Cores:** edite os tokens CSS em `assets/css/deck.css` (seção `:root`).
-- **Textos e dados (POP):** edite diretamente o `index.html` dentro das `<section>` correspondentes.
-- **Textos e dados (Treinamento):** edite `sections/NN-nome.html` e rode `python scripts/build_deck.py`.
-- **Favicon:** substitua `assets/img/favicon.svg`.
-- **Ordem dos slides (POP):** mova os blocos `<section>` dentro de `<article id="webslides">`.
-- **Ordem dos slides (Treinamento):** renomeie os arquivos em `sections/` e rode o build.
+| O que | Onde |
+|-------|------|
+| **Cores / Tokens** | `assets/css/deck.css` → seção `:root` |
+| **Textos (POP)** | Edite direto no `index.html` das `<section>` |
+| **Textos (Treinamento)** | Edite `sections/NN-nome.html` + `python scripts/build_deck.py` |
+| **Favicon** | Substitua `assets/img/favicon.svg` |
+| **Ordem slides (POP)** | Mova blocos `<section>` dentro de `<article id="webslides">` |
+| **Ordem slides (Treinamento)** | Renomeie arquivos em `sections/` + build |
 
 ---
 
-## 🔧 Solução de problemas
-
-| Problema | Possível causa | Solução |
-|----------|----------------|---------|
-| Apresentação não abre | Caminho do arquivo incorreto | Abra o `index.html` diretamente pelo navegador (`Ctrl+O`) |
-| Índice não aparece | `data-title` ausente ou mal formado | Verifique os atributos `data-title` e `data-section` nas seções |
-| Cores não mudaram | Cache do navegador | Pressione `Ctrl+F5` para recarregar os assets |
-| PDF com fundo branco | "Gráficos de fundo" desativado | Ative a opção nas configurações de impressão do navegador |
-| Layout quebrado no celular | Zoom ou orientação bloqueada | Use modo retrato/paisagem normalmente; o deck é responsivo |
-
----
-
-## 🤝 Contribuição
-
-1. Preencha os campos marcados com `—` e `class="fill"` conforme os dados forem confirmados.
-2. Atualize o mapa de slides se adicionar ou remover seções.
-3. Mantenha os tokens de cor e a tipografia consistentes com a identidade da InnovEdu.
-4. Valide o calendário, escopo e indicadores com a rede municipal antes de congelar a versão final.
-5. Abra um pull request descrevendo o que foi preenchido ou ajustado.
-
----
-
-## 📊 Versionamento e changelog
+## 📊 Versionamento e Changelog
 
 | Versão | Data | Alterações |
 |--------|------|------------|
-| 1.0.0 | Nov/2026 | Primeira versão com 24 slides do planejamento trimestral POP |
-| 1.1.0 | Dez/2026 | Adição da apresentação de treinamento interno (5 slides) |
-| 1.2.0 | Dez/2026 | Treinamento interno organizado em seções (`sections/`) com script de build |
-| 1.3.0 | Dez/2026 | Módulo 1 do treinamento desdobrado em 8 páginas (POP, tablets e aplicação) |
+| `1.4.0` | Dez/2026 | Módulo 1 reestruturado em 10 páginas: responsabilidades do técnico, envio obrigatório dos dados, comunicação e checklist |
+| `1.3.0` | Dez/2026 | Módulo 1 do treinamento desdobrado em 8 páginas (POP, tablets, aplicação) |
+| `1.2.0` | Dez/2026 | Treinamento organizado em seções (`sections/`) com script de build |
+| `1.1.0` | Dez/2026 | Adição da apresentação de treinamento interno |
+| `1.0.0` | Nov/2026 | Primeira versão com planejamento trimestral POP |
 
 ---
 
-## 📚 Base e créditos
+## 📚 Base e Créditos
 
-- **WebSlides 1.5.0** — Jose Luís Antúnez e contribuidores (licença MIT)
-- **Tipografia** — Poppins e Inter (Google Fonts)
-- **Tokens visuais** — paleta da identidade InnovEdu (`#6B25D6`, `#FF3B9E`, `#F87185`, `#A755F7`, `#FFFFFF`)
-- **Conteúdo operacional** — baseado no POP InnovEdu (avaliações impressas e digitais)
+- **WebSlides 1.5.0** — Jose Luís Antúnez e contribuidores (licença MIT) → [webslides.tv](https://webslides.tv/)
+- **Tipografia** — Poppins & Inter (Google Fonts)
+- **Identidade visual** — InnovEdu (`#6B25D6`, `#FF3B9E`, `#A755F7`, `#FFFFFF`)
+- **Conteúdo operacional** — POP InnovEdu (avaliações impressas e digitais)
 
 ---
 
-## ⚠️ Observação importante
+## ⚠️ Observação Importante
 
-As datas de semana, metas e indicadores são uma **proposta de trabalho**. Valide o calendário, o escopo e os números com a rede municipal e as áreas responsáveis antes de congelar a versão final da apresentação.
+> **Datas, metas e indicadores são propostas de trabalho.**  
+> Valide calendário, escopo e números com a rede municipal e áreas responsáveis antes de congelar a versão final.
+
+---
+
+<div align="center">
+
+**Setor Operacional · InnovEdu Soluções Educativas** · Dezembro 2026
+
+</div>

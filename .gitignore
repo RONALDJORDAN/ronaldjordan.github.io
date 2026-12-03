@@ -1,16 +1,21 @@
 # Python
 __pycache__/
 *.py[c]
-*.pyc
 *.pyo
 
 # Logs
 *.log
 firebase-debug.log
 
-# Pasta de scripts temporários de teste (build_deck.py é versionado)
+# Scripts (keep build_deck.py)
 scripts/*
 !scripts/build_deck.py
+
+# Docs
+docs/
+
+# Kilo config
+.kilo/
 
 # OS
 .DS_Store

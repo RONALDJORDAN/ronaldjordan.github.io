@@ -2104,6 +2104,194 @@ kbd {
 }
 
 /* --------------------------------------------------------------------------
+   CHECKLIST CONSOLIDADO · PRÉ / DURANTE / PÓS
+   -------------------------------------------------------------------------- */
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+  margin-top: .4rem;
+}
+
+.checklist-col {
+  padding: 1.8rem 1.8rem 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.checklist-col h3 {
+  margin: 0 0 1.2rem;
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.checklist-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .75rem;
+}
+
+.checklist-items li {
+  position: relative;
+  padding-left: 2.2rem;
+  font-size: 1.12rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.checklist-items li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: .1em;
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 4px;
+  background: var(--brand-light);
+  color: var(--brand);
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Cards numerados de erro, regra e FAQ */
+.error-grid { counter-reset: error; }
+.rule-grid { counter-reset: rule; }
+
+.error-card,
+.rule-card,
+.faq-card {
+  position: relative;
+  padding: 1.9rem 2rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 14px 30px -26px rgba(16, 24, 40, .5);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  overflow: hidden;
+}
+
+.error-card:hover,
+.rule-card:hover,
+.faq-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.error-card {
+  counter-increment: error;
+  border-left: 4px solid var(--coral);
+  background: linear-gradient(180deg, rgba(255, 59, 158, .05), transparent 55%), var(--white);
+}
+
+.rule-card {
+  counter-increment: rule;
+  border-left: 4px solid var(--brand);
+  background: linear-gradient(180deg, rgba(107, 37, 214, .055), transparent 55%), var(--white);
+}
+
+.error-card::after,
+.rule-card::after {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  font-family: var(--font-head);
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.05em;
+}
+
+.error-card::after {
+  content: counter(error, decimal-leading-zero);
+  color: rgba(225, 29, 72, .09);
+}
+
+.rule-card::after {
+  content: counter(rule, decimal-leading-zero);
+  color: rgba(107, 37, 214, .10);
+}
+
+.error-kicker,
+.rule-kicker {
+  display: inline-block;
+  margin: 0 0 .7rem;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.error-kicker { color: var(--coral-dark); }
+.rule-kicker { color: var(--brand-dark); }
+
+.error-card h3,
+.rule-card h3 {
+  margin: 0 0 .5rem;
+  font-size: 1.7rem;
+  line-height: 1.25;
+  letter-spacing: -.02em;
+}
+
+.error-card p,
+.rule-card p {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.faq-card h3 {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  margin: 0 0 .55rem;
+  font-size: 1.28rem;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+}
+
+.faq-card h3::before {
+  content: "?";
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 7px;
+  background: var(--brand-light);
+  color: var(--brand-dark);
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.faq-card p {
+  margin: 0;
+  padding-left: 2.75rem;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.faq-card strong { color: var(--ink); }
+
+@media (max-width: 900px) {
+  .checklist {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
    20. SLIDE 14 · RACI
    -------------------------------------------------------------------------- */
 .raci-table th,
@@ -2748,13 +2936,13 @@ kbd {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 3.6rem;
-  height: 3.6rem;
-  border-radius: 50%;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 9px;
   background: linear-gradient(135deg, var(--brand) 0%, var(--magenta) 100%);
   color: #fff;
   font-family: var(--font-head);
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 1.2rem;
 }
@@ -2811,16 +2999,45 @@ html.fullscreen .module-cover .cover-main h1 {
 .module-cover .module-cards {
   margin: 0;
   max-width: 1180px;
+  gap: 0;
+  border-top: 1px solid rgba(255, 255, 255, .14);
 }
 
 .module-cover .module-cards--2 {
   max-width: 860px;
 }
 
+/* Agenda aberta em colunas: sem caixas, só a régua e as divisórias. */
 .module-cover .module-card {
-  padding: 1.8rem;
-  background: rgba(255, 255, 255, .07);
-  border-color: rgba(255, 255, 255, .16);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  border-left: 1px solid rgba(255, 255, 255, .12);
+  padding: 2rem 2.4rem 0;
+}
+
+.module-cover .module-card:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.module-cover .module-card:last-child {
+  padding-right: 0;
+}
+
+.module-cover .module-card::before {
+  display: none;
+}
+
+.module-cover .module-card:hover {
+  transform: none;
+  background: none;
+  border-color: transparent;
+  border-left-color: rgba(255, 255, 255, .12);
+}
+
+.module-cover .module-card:first-child:hover {
+  border-left-color: transparent;
 }
 
 .module-cover .module-card h3 {
@@ -2864,7 +3081,15 @@ html.fullscreen .module-cover .cover-main h1 {
   }
 
   .module-cover .module-card {
-    padding: 1.3rem 1.5rem;
+    padding: 1.4rem 1.6rem 0;
+  }
+
+  .module-cover .module-card:first-child {
+    padding-left: 0;
+  }
+
+  .module-cover .module-card:last-child {
+    padding-right: 0;
   }
 
   .module-cover .module-card h3 {
@@ -4108,7 +4333,7 @@ html.fullscreen .module-cover .cover-main h1 {
   }
 
   #webslides > section {
-    padding: clamp(8rem, 10.5vh, 9.5rem) 4.8rem clamp(6.5rem, 8.5vh, 8rem);
+    padding: clamp(6.5rem, 9vh, 8.5rem) 4.8rem clamp(6rem, 8vh, 7.5rem);
   }
 
   .slide-head {
@@ -4238,7 +4463,7 @@ html.fullscreen .module-cover .cover-main h1 {
    -------------------------------------------------------------------------- */
 @media (min-width: 1400px) and (min-height: 1000px) {
   #webslides > section {
-    padding: 14rem 6rem 12rem;
+    padding: 11rem 6rem 8rem;
   }
 
   .deck-header,
@@ -4248,17 +4473,17 @@ html.fullscreen .module-cover .cover-main h1 {
   }
 
   .slide-head h2 {
-    font-size: clamp(4.8rem, 6vw, 6.4rem);
+    font-size: clamp(4rem, 4.8vw, 5.2rem);
     line-height: 1.1;
   }
 
   .slide-head .lead {
-    font-size: 2rem;
-    line-height: 1.7;
+    font-size: 1.7rem;
+    line-height: 1.6;
   }
 
   .kicker {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
   }
 
   .card,
@@ -4267,8 +4492,8 @@ html.fullscreen .module-cover .cover-main h1 {
   .module-card,
   .quarter-month,
   .month-summary {
-    padding: 2.6rem;
-    font-size: 1.2rem;
+    padding: 2rem;
+    font-size: 1.1rem;
   }
 
   .card h3,
@@ -4276,15 +4501,15 @@ html.fullscreen .module-cover .cover-main h1 {
   .pop-block h3,
   .module-card h3,
   .month-summary h3 {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
 
   .card p,
   .flow-step p,
   .pop-list li,
   .month-summary-list li {
-    font-size: 1.2rem;
-    line-height: 1.6;
+    font-size: 1.1rem;
+    line-height: 1.55;
   }
 
   .pill {
@@ -4297,9 +4522,9 @@ html.fullscreen .module-cover .cover-main h1 {
   }
 
   .module-card-num {
-    width: 4.4rem;
-    height: 4.4rem;
-    font-size: 1.7rem;
+    width: 4rem;
+    height: 4rem;
+    font-size: 1.6rem;
   }
 
   .cal-day-name {
@@ -4777,6 +5002,17 @@ html.fullscreen .module-cover .cover-main h1 {
     max-width: none;
   }
 
+  .module-cover .module-cards {
+    border-top: 0;
+    gap: 1.6rem;
+  }
+
+  .module-cover .module-card,
+  .module-cover .module-card:first-child {
+    border-left: 0;
+    padding: 0;
+  }
+
   .device-layout {
     grid-template-columns: 1fr;
     gap: 1.6rem;
@@ -4816,7 +5052,7 @@ html.fullscreen .module-cover .cover-main h1 {
   }
 
   #webslides > section {
-    padding: 14rem 0 11rem;
+    padding: 12rem 0 9rem;
   }
 
   .deck-header {
@@ -4833,51 +5069,51 @@ html.fullscreen .module-cover .cover-main h1 {
   .cover-year { font-size: 1.3rem; }
 
   #webslides > section {
-    padding: 14rem 6rem 11rem;
+    padding: 12rem 6rem 9rem;
   }
 
   .kicker {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     gap: 1rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.6rem;
   }
   .kicker::before { width: 3.2rem; height: 3px; }
 
   .slide-head h2 {
-    font-size: clamp(4rem, 5vw, 6rem);
+    font-size: clamp(3.8rem, 4.2vw, 5.4rem);
     line-height: 1.15;
-    margin-bottom: 2rem;
+    margin-bottom: 1.6rem;
     max-width: 1400px;
   }
 
   .slide-head .lead {
-    font-size: 2rem;
-    line-height: 1.7;
-    margin-bottom: 3rem;
+    font-size: 1.7rem;
+    line-height: 1.6;
+    margin-bottom: 2.2rem;
     max-width: 1100px;
   }
 
   .card {
-    padding: 3rem;
-    border-radius: 20px;
+    padding: 2.2rem;
+    border-radius: 18px;
   }
-  .card h3 { font-size: 2.2rem; }
-  .card p { font-size: 1.5rem; line-height: 1.7; }
+  .card h3 { font-size: 1.9rem; }
+  .card p { font-size: 1.35rem; line-height: 1.6; }
 
-  .icon-box { width: 6rem; height: 6rem; border-radius: 16px; }
-  .icon-box .icon { width: 3rem; height: 3rem; }
+  .icon-box { width: 5rem; height: 5rem; border-radius: 14px; }
+  .icon-box .icon { width: 2.6rem; height: 2.6rem; }
 
-  .pop-block h3 { font-size: 2rem; }
-  .pop-list li { font-size: 1.4rem; line-height: 1.7; margin-bottom: 1rem; }
-  .pop-list strong { font-size: 1.5rem; }
+  .pop-block h3 { font-size: 1.8rem; }
+  .pop-list li { font-size: 1.25rem; line-height: 1.6; margin-bottom: .7rem; }
+  .pop-list strong { font-size: 1.35rem; }
 
-  .flow-step { padding: 2.5rem 2rem; border-radius: 16px; }
-  .flow-step h3 { font-size: 1.8rem; }
-  .flow-step p { font-size: 1.4rem; }
+  .flow-step { padding: 2rem 1.6rem; border-radius: 14px; }
+  .flow-step h3 { font-size: 1.6rem; }
+  .flow-step p { font-size: 1.25rem; }
 
   .module-card h3 { font-size: 2rem; }
   .module-card-meta { font-size: 1.4rem; }
-  .module-card-num { font-size: 4rem; }
+  .module-card-num { font-size: 3.4rem; }
 
   .rule-strip .rule {
     padding: 2rem;
@@ -4886,9 +5122,9 @@ html.fullscreen .module-cover .cover-main h1 {
   .rule-strip .rule strong { font-size: 2rem; }
   .rule-strip .rule span { font-size: 1.3rem; }
 
-  .callout { padding: 2rem 2.5rem; border-radius: 16px; margin-top: 3rem; }
-  .callout strong { font-size: 1.3rem; }
-  .callout p { font-size: 1.5rem; }
+  .callout { padding: 1.6rem 2rem; border-radius: 14px; margin-top: 2.2rem; }
+  .callout strong { font-size: 1.25rem; }
+  .callout p { font-size: 1.3rem; }
 
   .btn { padding: 1.6rem 2.6rem; font-size: 1.6rem; border-radius: 12px; }
   .btn .icon { width: 2rem; height: 2rem; }
@@ -4901,21 +5137,21 @@ html.fullscreen .module-cover .cover-main h1 {
 
   .deck-footer { padding: 2rem 6rem 2.5rem; gap: 3rem; }
 
-  /* Navegação na lateral direita em telas grandes (TV/monitor) */
+  /* Navegação compacta no canto inferior direito em telas grandes (TV/monitor) */
   .deck-footer {
-    flex-direction: column;
-    align-items: flex-end;
+    flex-direction: row;
+    align-items: center;
     justify-content: flex-end;
     right: 6rem;
-    bottom: 6rem;
+    bottom: 3rem;
     left: auto;
     width: auto;
     height: auto;
-    padding: 2rem;
+    padding: 1rem 1.4rem;
     gap: 1rem;
     background: rgba(255, 255, 255, .12);
     backdrop-filter: blur(12px);
-    border-radius: 20px;
+    border-radius: 14px;
     border: 1px solid rgba(255, 255, 255, .18);
     box-shadow: var(--shadow-hover);
   }
@@ -4932,24 +5168,21 @@ html.fullscreen .module-cover .cover-main h1 {
   }
 
   .deck-footer-note {
-    order: 1;
-    font-size: 1rem;
-    text-align: right;
-    margin-bottom: 1rem;
+    display: none;
   }
 
   .deck-controls {
     order: 2;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 1rem;
-    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: .6rem;
+    width: auto;
   }
 
   .deck-controls .deck-btn--nav {
-    width: 4.4rem;
-    height: 4.4rem;
-    border-radius: 12px;
+    width: 3.4rem;
+    height: 3.4rem;
+    border-radius: 10px;
     background: rgba(255, 255, 255, .18);
     border: 1px solid rgba(255, 255, 255, .24);
   }
@@ -4966,10 +5199,10 @@ html.fullscreen .module-cover .cover-main h1 {
 
   .deck-count {
     order: 3;
-    margin-top: 1rem;
-    text-align: right;
-    min-width: auto;
-    font-size: 1.3rem;
+    margin-top: 0;
+    text-align: center;
+    min-width: 5rem;
+    font-size: 1.1rem;
   }
 
   .deck-header, .deck-footer { pointer-events: auto; }
@@ -5010,13 +5243,17 @@ html.fullscreen .module-cover .cover-main h1 {
 @media (min-width: 1920px) and (min-height: 1200px) {
   html { font-size: 87.5%; }
   .deck-header { padding: 4rem 8rem; }
-  #webslides > section { padding: 16rem 8rem 13rem; }
+  #webslides > section { padding: 13rem 8rem 10rem; }
   .deck-footer { padding: 2.5rem 8rem 3rem; }
   .table-wrap { overflow-x: visible; }
 }
 
 /* Telas baixas: a tabela de dúvidas precisa de mais folga vertical. */
 @media (max-height: 820px) and (min-width: 1101px) {
+  html {
+    font-size: 68.75%;
+  }
+
   .cover-main {
     padding: 3rem 0;
   }
