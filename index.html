@@ -497,6 +497,21 @@
       width: 100%;
       overflow: hidden;
       flex-shrink: 0;
+      background: linear-gradient(135deg, var(--bg-elevated) 0%, var(--bg-card) 100%);
+      position: relative;
+    }
+
+    .resource-cover::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(167, 85, 247, 0.05) 0%, rgba(255, 59, 158, 0.05) 100%);
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+
+    .resource-cover.loaded::before {
+      opacity: 0;
     }
 
     .resource-cover svg {
@@ -921,6 +936,33 @@
           if (link) link.click();
         }
       });
+    });
+
+    // Lazy load cover SVGs
+    const coverObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const cover = entry.target;
+          const src = cover.dataset.coverSrc;
+          if (src && !cover.dataset.loaded) {
+            fetch(src)
+              .then(r => r.text())
+              .then(html => {
+                cover.innerHTML = html;
+                cover.dataset.loaded = 'true';
+                cover.classList.add('loaded');
+              })
+              .catch(() => {
+                cover.style.background = 'linear-gradient(135deg, var(--bg-elevated), var(--bg-card))';
+              });
+            obs.unobserve(cover);
+          }
+        }
+      });
+    }, { rootMargin: '100px' });
+
+    document.querySelectorAll('.resource-cover[data-cover-src]').forEach(cover => {
+      coverObserver.observe(cover);
     });
 
     // Respect prefers-reduced-motion
