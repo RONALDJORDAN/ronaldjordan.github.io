@@ -34,7 +34,7 @@
     progressBar.style.width = ((current / total) * 100).toFixed(2) + '%';
 
     var section = slides[current - 1];
-    var isCover = current === 1;
+    var isCover = current === 1 || section.classList.contains('module-cover');
 
     document.body.classList.toggle('is-cover', isCover);
     document.body.classList.toggle('theme-dark', section.classList.contains('slide--dark'));

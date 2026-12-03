@@ -8,8 +8,9 @@ __pycache__/
 *.log
 firebase-debug.log
 
-# Pasta de scripts temporários de teste
-scripts/
+# Pasta de scripts temporários de teste (build_deck.py é versionado)
+scripts/*
+!scripts/build_deck.py
 
 # OS
 .DS_Store

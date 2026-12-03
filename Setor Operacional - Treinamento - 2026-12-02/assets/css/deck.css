@@ -2775,6 +2775,131 @@ kbd {
   text-wrap: balance;
 }
 
+/* --------------------------------------------------------------------------
+   CAPAS DE MÓDULO · MESMA LINGUAGEM DA CAPA PRINCIPAL
+   -------------------------------------------------------------------------- */
+.module-cover .cover-main {
+  max-width: 1180px;
+  padding: 2.4rem 0 1.2rem;
+}
+
+.module-cover .cover-eyebrow {
+  margin-bottom: 1.4rem;
+}
+
+.module-cover .cover-main h1 {
+  margin-bottom: 1.6rem;
+  font-size: clamp(4.4rem, 6.4vw, 7.2rem);
+  line-height: .98;
+}
+
+html.fullscreen .module-cover .cover-main h1 {
+  font-size: 7.2rem;
+}
+
+.module-cover .cover-period {
+  margin-bottom: .8rem;
+  font-size: clamp(1.4rem, 1.5vw, 1.9rem);
+}
+
+.module-cover .cover-desc {
+  max-width: 760px;
+  margin-bottom: 2.2rem;
+  font-size: 1.25rem;
+}
+
+.module-cover .module-cards {
+  margin: 0;
+  max-width: 1180px;
+}
+
+.module-cover .module-cards--2 {
+  max-width: 860px;
+}
+
+.module-cover .module-card {
+  padding: 1.8rem;
+  background: rgba(255, 255, 255, .07);
+  border-color: rgba(255, 255, 255, .16);
+}
+
+.module-cover .module-card h3 {
+  font-size: 1.45rem;
+}
+
+.module-cover .module-card-meta {
+  font-size: 1.05rem;
+}
+
+.module-progress {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .66);
+  white-space: nowrap;
+}
+
+/* Notebooks e telas mais baixas: capa de módulo compacta para caber sem rolagem */
+@media (max-height: 1000px) and (min-width: 1101px) {
+  .module-cover .cover-main {
+    padding: 1.2rem 0 .8rem;
+  }
+
+  .module-cover .cover-main h1 {
+    margin-bottom: 1.2rem;
+    font-size: clamp(4rem, 7vh, 6rem);
+  }
+
+  .module-cover .cover-eyebrow {
+    margin-bottom: 1rem;
+  }
+
+  .module-cover .cover-period {
+    margin-bottom: .6rem;
+  }
+
+  .module-cover .cover-desc {
+    margin-bottom: 1.4rem;
+  }
+
+  .module-cover .module-card {
+    padding: 1.3rem 1.5rem;
+  }
+
+  .module-cover .module-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .module-cover .module-card-meta {
+    font-size: .95rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .module-cover .cover-main {
+    padding: 2rem 0;
+  }
+
+  .module-cover .cover-main h1 {
+    font-size: clamp(3rem, 9vw, 4.4rem);
+  }
+
+  .module-cover .cover-period {
+    font-size: 1.2rem;
+  }
+
+  .module-cover .cover-desc {
+    font-size: 1rem;
+  }
+
+  .module-cover .cover-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .8rem;
+  }
+}
+
 /* POP Content Grids */
 .pop-grid-2,
 .pop-grid-3 {
@@ -2845,6 +2970,11 @@ kbd {
   width: 2.4rem;
   text-align: right;
   padding-right: .8rem;
+}
+
+/* Continua a numeração a partir do 5º item (segunda coluna) */
+.pop-list--continue-5 {
+  counter-reset: pop-item 4;
 }
 
 .pop-callout {
@@ -3971,8 +4101,8 @@ kbd {
   }
 }
 
-/* Telas mais baixas (notebooks 1366×768) */
-@media (max-height: 1000px) and (min-width: 1101px) {
+/* Telas mais baixas (notebooks 1366×768 e TVs 1080p) */
+@media (max-height: 1120px) and (min-width: 1101px) {
   html {
     font-size: 75%;
   }
@@ -4664,7 +4794,7 @@ kbd {
    TV / TELA GRANDE — otimização para apresentação em TV (16:9)
    Aumenta tamanhos, espaçamento e contraste para leitura à distância.
    ========================================================================== */
-@media (min-width: 1280px) and (min-height: 1000px) {
+@media (min-width: 1280px) and (min-height: 1121px) {
   html { font-size: 75%; }
 
   #webslides .wrap {
@@ -4717,12 +4847,14 @@ kbd {
     font-size: clamp(4rem, 5vw, 6rem);
     line-height: 1.15;
     margin-bottom: 2rem;
+    max-width: 1400px;
   }
 
   .slide-head .lead {
     font-size: 2rem;
     line-height: 1.7;
     margin-bottom: 3rem;
+    max-width: 1100px;
   }
 
   .card {
@@ -4873,7 +5005,9 @@ kbd {
   .closing-contact { font-size: 1.4rem; }
 }
 
-@media (min-width: 1920px) {
+/* Só para telas realmente grandes: em 1920×1080 o layout usa a escala de TV
+   (75%), garantindo que os slides densos caibam sem corte. */
+@media (min-width: 1920px) and (min-height: 1200px) {
   html { font-size: 87.5%; }
   .deck-header { padding: 4rem 8rem; }
   #webslides > section { padding: 16rem 8rem 13rem; }

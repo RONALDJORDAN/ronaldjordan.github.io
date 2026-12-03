@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6B25D6">
 
-  <title>Treinamento Interno — Setor Operacional</title>
+  <title>Rumo à Pão de Açúcar — Treinamento Interno</title>
   <meta name="description"
-    content="Treinamento interno do Setor Operacional InnovEdu — POP, Diretrizes e Dúvidas, Mapeamento de Escolas Pão de Açúcar e considerações finais.">
+    content="Treinamento interno do Setor Operacional InnovEdu — visão geral, POP, Diretrizes e Dúvidas e Mapeamento de Escolas Pão de Açúcar.">
 
   <!--
     =====================================================================
@@ -17,7 +17,10 @@
     =====================================================================
 
     COMO EDITAR
-    - Cada <section> dentro de <article id="webslides"> é um slide.
+    - O index.html é GERADO a partir deste template + sections/.
+    - Cada slide fica em sections/NN-nome.html (uma <section> por arquivo).
+    - Edite apenas a seção desejada e rode na raiz: python scripts/build_deck.py
+    - Para reordenar, renomeie os arquivos de sections/ (a ordem é alfabética).
     - O índice usa os atributos data-title e data-section de cada section.
     - Campos pendentes usam class="fill" e, quando útil, data-field="...".
 
@@ -47,7 +50,7 @@
   <!-- ================================================================
        SPRITE DE ÍCONES
        ================================================================ -->
-<svg class="svg-sprite" aria-hidden="true" focusable="false">
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 24 24">
       <path d="M4 12h16M14 6l6 6-6 6" />
     </symbol>
@@ -170,7 +173,9 @@
       <rect x="3" y="7" width="18" height="13" rx="2" />
       <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18" />
     </symbol>
-  </svg>  <!-- ================================================================
+  </svg>
+
+  <!-- ================================================================
        CHROME FIXO · CABEÇALHO / RODAPÉ / PROGRESSO
        ================================================================ -->
   <div class="deck-header" aria-hidden="true">
@@ -185,6 +190,9 @@
   <main role="main">
     <article id="webslides">
 
+      <!-- ============================================================
+           SLIDE 01 · CAPA PRINCIPAL
+           ============================================================ -->
       <section class="slide slide--cover slide--dark" data-theme="dark" data-title="Capa" data-section="Abertura">
         <span class="cover-glow" aria-hidden="true"></span>
         <span class="cover-grid" aria-hidden="true"></span>
@@ -201,9 +209,9 @@
 
           <div class="cover-main">
             <p class="cover-eyebrow">Treinamento interno · Setor Operacional</p>
-            <h1>Treinamento<br><span class="grad-text">operacional</span></h1>
+            <h1>Rumo à<br><span class="grad-text">Pão de Açúcar</span></h1>
             <p class="cover-period">
-              Módulo 1 · POP <span class="sep">·</span> Módulo 2 · Diretrizes e Dúvidas <span class="sep">·</span> Módulo 3 · Mapeamento
+              1 · POP <span class="sep">·</span> 2 · Diretrizes e Dúvidas <span class="sep">·</span> 3 · Mapeamento
             </p>
             <p class="cover-desc">
               Formação da equipe do Setor Operacional · InnovEdu<br>
@@ -218,10 +226,6 @@
           </div>
 
           <div class="cover-bottom">
-            <div class="cover-meta">
-              <div><strong>Versão</strong>Estrutura base · v1.0</div>
-              <div><strong>Atualização</strong>Novembro de 2026</div>
-            </div>
             <div class="cover-hint">
               <kbd>←</kbd><kbd>→</kbd> navegar
               <span class="hint-sep"></span>
@@ -233,6 +237,9 @@
         </div>
       </section>
 
+      <!-- ============================================================
+           SLIDE 02 · OBJETIVOS
+           ============================================================ -->
       <section class="slide slide--paper" data-title="O que você precisa dominar" data-section="Abertura">
         <div class="wrap">
           <div class="slide-head">
@@ -269,96 +276,629 @@
                 <use href="#i-clipboard"></use>
               </svg></span>
             <div><strong>Formato do treinamento</strong>
-              <p>Módulo 1 · POP (8 slides) → Módulo 2 · Diretrizes e Dúvidas (5 slides) → Módulo 3 · Mapeamento (4 slides). Checkpoints ao final de cada módulo.</p>
+              <p>Módulo 1 · POP (9 slides) → Módulo 2 · Diretrizes e Dúvidas → Módulo 3 · Mapeamento. Checkpoints ao final de
+                cada módulo.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="slide slide--dark" data-theme="dark" data-title="Módulo 1 · POP" data-section="Módulo 1">
-        <span class="module-glow" aria-hidden="true"></span>
-        <div class="wrap module-wrap">
-          <div class="module-head">
-            <p class="kicker">Módulo 01</p>
-            <h2>POP — Processos Operacionais Padrão</h2>
-            <p class="lead">Padronização dos procedimentos para aplicação de avaliações em Pão de Açúcar.</p>
+      <!-- ============================================================
+           SLIDE 03 · MÓDULO 1 · POP
+           ============================================================ -->
+      <section class="slide slide--cover slide--dark module-cover" data-theme="dark" data-title="Módulo 1 · POP" data-section="Módulo 1">
+        <span class="cover-glow" aria-hidden="true"></span>
+        <span class="cover-grid" aria-hidden="true"></span>
+        <span class="cover-watermark" aria-hidden="true">01</span>
+
+        <div class="wrap cover-wrap">
+          <div class="cover-top">
+            <div class="cover-brand">
+              <span class="cover-brand-mark">InnovEdu</span>
+              <span class="cover-brand-sub">Soluções Educativas</span>
+            </div>
+            <span class="cover-year">Módulo 01 · 2026/27</span>
           </div>
-          <p class="module-author">POP InnovEdu · Kristhofee Felipe Ferreira da Silva</p>
-          <div class="module-cards module-cards--3">
-            <article class="module-card">
-              <span class="module-card-num">1</span>
-              <h3>Preparação</h3>
-              <p class="module-card-meta">Triagem · produção · kits · tablets · reserva</p>
-            </article>
-            <article class="module-card">
-              <span class="module-card-num">2</span>
-              <h3>Protocolo de campo</h3>
-              <p class="module-card-meta">Crachás · rádios · Starlink · checklist final</p>
-            </article>
-            <article class="module-card">
-              <span class="module-card-num">3</span>
-              <h3>Aplicação e conduta</h3>
-              <p class="module-card-meta">Pré-aplicação · durante · encerramento e sincronização</p>
-            </article>
+
+          <div class="cover-main">
+            <p class="cover-eyebrow">Módulo 01 · POP</p>
+            <h1>Processos<br><span class="grad-text">Operacionais Padrão</span></h1>
+            <p class="cover-period">
+              Preparação <span class="sep">·</span> Protocolo de campo <span class="sep">·</span> Aplicação e conduta
+            </p>
+            <p class="cover-desc">
+              Padronização dos procedimentos para aplicação de avaliações em Pão de Açúcar.
+            </p>
+
+            <div class="module-cards module-cards--3">
+              <article class="module-card">
+                <span class="module-card-num">1</span>
+                <h3>Preparação</h3>
+                <p class="module-card-meta">Triagem · produção · kits · tablets · reserva</p>
+              </article>
+              <article class="module-card">
+                <span class="module-card-num">2</span>
+                <h3>Protocolo de campo</h3>
+                <p class="module-card-meta">Crachás · rádios · Starlink · checklist final</p>
+              </article>
+              <article class="module-card">
+                <span class="module-card-num">3</span>
+                <h3>Aplicação e conduta</h3>
+                <p class="module-card-meta">Pré-aplicação · durante · encerramento e sincronização</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-hint">
+              <kbd>←</kbd><kbd>→</kbd> navegar
+              <span class="hint-sep"></span>
+              <kbd>I</kbd> índice
+            </div>
+            <span class="module-progress">Módulo 01 de 03</span>
           </div>
         </div>
       </section>
 
-      <section class="slide slide--dark" data-theme="dark" data-title="Módulo 2 · Diretrizes e Dúvidas"
-        data-section="Módulo 2">
-        <span class="module-glow" aria-hidden="true"></span>
-        <div class="wrap module-wrap">
-          <div class="module-head">
-            <p class="kicker">Módulo 02</p>
-            <h2>Diretrizes e Dúvidas</h2>
-            <p class="lead">Os alicerces que sustentam a operação, as respostas padronizadas e o caminho correto para escalar o que foge do POP.</p>
+      <!-- ============================================================
+           SLIDE 04 · MÓDULO 1 · O QUE VAMOS FAZER E ONDE
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="1.1 O que vamos fazer e onde" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 01 de 08</p>
+                <h2>O que vamos fazer e onde</h2>
+                <p class="lead">Aplicar avaliações impressas e digitais nas escolas municipais de Pão de Açúcar, com
+                  preparação logística, suporte de campo e sincronização dos resultados.</p>
+              </div>
+              <span class="pill pill--brand">Visão geral</span>
+            </div>
           </div>
-          <p class="module-author">Setor Operacional · InnovEdu</p>
-          <div class="module-cards module-cards--3">
-            <article class="module-card">
-              <span class="module-card-num">1</span>
-              <h3>Alicerces internos</h3>
-              <p class="module-card-meta">As regras-base que valem em qualquer escola</p>
+
+          <div class="cols-4">
+            <article class="card metric-card">
+              <span class="metric-value">19</span>
+              <span class="metric-label">Escolas</span>
+              <span class="metric-note">Unidades municipais atendidas</span>
             </article>
-            <article class="module-card">
-              <span class="module-card-num">2</span>
-              <h3>Dúvidas frequentes</h3>
-              <p class="module-card-meta">Respostas padronizadas para o campo</p>
+            <article class="card metric-card">
+              <span class="metric-value">147</span>
+              <span class="metric-label">Turmas</span>
+              <span class="metric-note">Do 1º ao 9º ano</span>
             </article>
-            <article class="module-card">
-              <span class="module-card-num">3</span>
-              <h3>Escalação e conduta</h3>
-              <p class="module-card-meta">Quando parar, a quem recorrer e como agir</p>
+            <article class="card metric-card">
+              <span class="metric-value">3.078</span>
+              <span class="metric-label">Alunos</span>
+              <span class="metric-note">Inscritos no cronograma</span>
             </article>
+            <article class="card metric-card">
+              <span class="metric-value">4</span>
+              <span class="metric-label">Dias</span>
+              <span class="metric-note">07, 09, 10 e 11 de dezembro</span>
+            </article>
+          </div>
+
+          <div class="pop-grid-2">
+            <div class="pop-block">
+              <h3>O que vamos fazer</h3>
+              <ul class="pop-list">
+                <li><strong>Impresso:</strong> triagem, produção gráfica, etiquetagem, kits e lacração.</li>
+                <li><strong>Digital:</strong> tablets provisionados, auditados e reservados por escola.</li>
+                <li><strong>Campo:</strong> crachás, rádios, Starlink e checklist final de saída.</li>
+                <li><strong>Aplicação:</strong> pré-aplicação, conduta em sala e sincronização dos resultados.</li>
+              </ul>
+            </div>
+
+            <div class="pop-block">
+              <h3>Onde e quando</h3>
+              <ul class="pop-list">
+                <li><strong>07/12 · segunda:</strong> 7 escolas · 476 alunos.</li>
+                <li><strong>09/12 · quarta:</strong> 7 escolas · 1.071 alunos.</li>
+                <li><strong>10/12 · quinta:</strong> 3 escolas · 800 alunos.</li>
+                <li><strong>11/12 · sexta:</strong> 2 escolas · 731 alunos.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="slide slide--dark" data-theme="dark" data-title="Módulo 3 · Mapeamento" data-section="Módulo 3">
-        <span class="module-glow" aria-hidden="true"></span>
-        <div class="wrap module-wrap">
-          <div class="module-head">
-            <p class="kicker">Módulo 03</p>
-            <h2>Mapeamento</h2>
-            <p class="lead">Escolas de Pão de Açúcar e logística da própria aplicação: o que precisa estar definido antes da saída e conferido na volta.</p>
+      <!-- ============================================================
+           SLIDE 05 · MÓDULO 1 · PROVAS EM TABLETS
+           ============================================================ -->
+      <section class="slide slide--white" data-title="1.2 Provas em tablets" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 02 de 08</p>
+                <h2>Provas em tablets</h2>
+                <p class="lead">Antes de configurar qualquer aparelho, a demanda digital precisa estar validada: localidade,
+                  insumos no Drive, cronograma e documentação de campo.</p>
+              </div>
+              <span class="pill pill--brand">Tablets</span>
+            </div>
           </div>
-          <p class="module-author">Aplicação presencial · 14 a 18 de dezembro de 2026</p>
-          <div class="module-cards module-cards--2">
-            <article class="module-card">
-              <span class="module-card-num">1</span>
-              <h3>Escolas de Pão de Açúcar</h3>
-              <p class="module-card-meta">Unidades, turmas, modalidade e regras de acesso</p>
-            </article>
-            <article class="module-card">
-              <span class="module-card-num">2</span>
-              <h3>Logística da aplicação</h3>
-              <p class="module-card-meta">Linha do tempo, kit de campo e checklist de bolso</p>
-            </article>
+
+          <div class="pop-grid-2">
+            <div class="pop-block">
+              <h3>2.1 Validação e triagem da demanda digital</h3>
+              <ul class="pop-list">
+                <li><strong>Conferência de localidade:</strong> confirmação do município e das escolas atendidas.</li>
+                <li><strong>Validação de insumos digitais:</strong> auditoria no Drive para garantir 100% das listas de
+                  presença e das credenciais de acesso (logins).</li>
+                <li><strong>Planejamento operacional:</strong> levantamento do quantitativo diário de aplicações
+                  programadas.</li>
+                <li><strong>Prazo mínimo de configuração:</strong> 10 dias úteis de antecedência para carga elétrica,
+                  configuração de software e impressões de suporte.</li>
+              </ul>
+            </div>
+
+            <div class="pop-block">
+              <h3>2.2 Preparação da documentação de campo</h3>
+              <ul class="pop-list">
+                <li><strong>Separação física:</strong> verificação da separação e da impressão correta da documentação por
+                  turma e por escola.</li>
+                <li><strong>Auditoria nominal:</strong> conferência e alinhamento entre as listas de presença e as listas de
+                  formulários presenciais ou de rascunho.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout--brand callout--compact">
+            <span class="callout-icon"><svg class="icon" aria-hidden="true">
+                <use href="#i-check"></use>
+              </svg></span>
+            <div><strong>Pré-requisito</strong>
+              <p>Sem listas de presença e logins validados, o provisionamento não começa.</p>
+            </div>
           </div>
         </div>
       </section>
 
-        </article>
+      <!-- ============================================================
+           SLIDE 06 · MÓDULO 1 · CONFIGURAÇÃO E PROVISIONAMENTO
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Configuração e provisionamento" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 03 de 08</p>
+                <h2>Configuração e provisionamento dos dispositivos</h2>
+                <p class="lead">O pacote digital de provas precisa chegar íntegro ao tablet, autenticado na cidade correta e
+                  com bateria em 100%.</p>
+              </div>
+              <span class="pill pill--brand">POP 2.3</span>
+            </div>
+          </div>
+
+          <div class="flow flow--4">
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-layers"></use>
+                </svg></span>
+              <h3>Integração do pacote</h3>
+              <p>Validar a integridade do pacote digital de provas e transferi-lo para a ferramenta de provisionamento.</p>
+            </article>
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-battery"></use>
+                </svg></span>
+              <h3>Carga inicial e setup</h3>
+              <p>Carregar os tablets, inicializar os equipamentos e executar o script de configuração.</p>
+            </article>
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-check"></use>
+                </svg></span>
+              <h3>Auditoria de software</h3>
+              <p>Conferir aparelho por aparelho: autenticação na cidade correta e avaliação instalada com sucesso.</p>
+            </article>
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-battery"></use>
+                </svg></span>
+              <h3>Carga final</h3>
+              <p>Desligar os aparelhos e reabastecer a bateria até 100% da capacidade.</p>
+            </article>
+          </div>
+
+          <div class="callout callout--amber callout--compact">
+            <span class="callout-icon"><svg class="icon" aria-hidden="true">
+                <use href="#i-alert"></use>
+              </svg></span>
+            <div><strong>Atenção</strong>
+              <p>Tablet sem autenticação na cidade correta ou sem a avaliação instalada não segue para campo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 07 · MÓDULO 1 · REDIMENSIONAMENTO E RESERVA
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Redimensionamento e reserva" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 04 de 08</p>
+                <h2>Redimensionamento e reserva de equipamentos</h2>
+                <p class="lead">Dimensionar é comparar alunos inscritos com a frota disponível — e separar uma reserva
+                  técnica para o que não pode falhar.</p>
+              </div>
+              <span class="pill pill--brand">POP 2.4</span>
+            </div>
+          </div>
+
+          <div class="pop-grid-2">
+            <div class="pop-block">
+              <h3>Cálculo de demanda</h3>
+              <ul class="pop-list">
+                <li><strong>Conferir o total de alunos inscritos</strong> em cada aplicação.</li>
+                <li><strong>Somar a demanda por escola e por dia</strong> de aplicação.</li>
+                <li><strong>Comparar a demanda com a capacidade da frota</strong> antes de fechar os lotes.</li>
+              </ul>
+            </div>
+
+            <div class="pop-block">
+              <h3>Reserva tática</h3>
+              <ul class="pop-list">
+                <li><strong>Separar os lotes de tablets por escola</strong> conforme o cronograma.</li>
+                <li><strong>Incluir unidades sobressalentes</strong> (reserva técnica) em cada lote.</li>
+                <li><strong>Acionar a reserva</strong> quando a demanda programada não atinge a capacidade máxima da
+                  frota.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="statement">Regra prática: cada escola recebe tablets para 100% dos alunos inscritos, mais uma reserva
+            técnica para substituições imediatas.</div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 08 · MÓDULO 1 · PROTOCOLO E SUPORTE LOGÍSTICO
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Protocolo e suporte logístico" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 05 de 08</p>
+                <h2>Protocolo de preparação geral e suporte logístico</h2>
+                <p class="lead">Nenhuma escola recebe a operação sem identificação, comunicação, conectividade de
+                  contingência e checklist final.</p>
+              </div>
+              <span class="pill pill--brand">POP 3</span>
+            </div>
+          </div>
+
+          <div class="cols-4">
+            <article class="card">
+              <span class="icon-box icon-box--brand pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-users"></use>
+                </svg></span>
+              <h3>Identificação</h3>
+              <p>Crachás oficiais de toda a equipe de aplicadores.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--teal pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-radio"></use>
+                </svg></span>
+              <h3>Comunicação</h3>
+              <p>1 rádio de comunicação por unidade escolar.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--amber pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-wifi"></use>
+                </svg></span>
+              <h3>Conectividade</h3>
+              <p>Antenas Starlink para falhas de rede nas escolas.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--coral pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-clipboard"></use>
+                </svg></span>
+              <h3>Checklist</h3>
+              <p>Impresso, tablets e kits de apoio conferidos.</p>
+            </article>
+          </div>
+
+          <div class="callout callout--brand callout--compact">
+            <span class="callout-icon"><svg class="icon" aria-hidden="true">
+                <use href="#i-package"></use>
+              </svg></span>
+            <div><strong>Checklist final</strong>
+              <p>Material impresso + dispositivos móveis + kits de suporte: caixas organizadoras, bolsas de transporte,
+                carregadores múltiplos e extensões elétricas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 09 · MÓDULO 1 · PRÉ-APLICAÇÃO
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Pré-aplicação" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 06 de 08</p>
+                <h2>Aplicação e conduta técnica — pré-aplicação</h2>
+                <p class="lead">A aplicação começa antes da sala de aula: auditoria de saída, chegada com antecedência,
+                  organização dos materiais e login prévio dos alunos.</p>
+              </div>
+              <span class="pill pill--brand">POP 4.1</span>
+            </div>
+          </div>
+
+          <div class="flow flow--4">
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-clipboard"></use>
+                </svg></span>
+              <h3>Auditoria prévia de saída</h3>
+              <p>Conferência rigorosa de todos os insumos e equipamentos antes do deslocamento para as escolas.</p>
+            </article>
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-clock"></use>
+                </svg></span>
+              <h3>Pontualidade técnica</h3>
+              <p>Chegada obrigatória ao local de aplicação com no mínimo 60 minutos de antecedência.</p>
+            </article>
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-layers"></use>
+                </svg></span>
+              <h3>Organização antecipada</h3>
+              <p>Triagem e separação dos materiais das turmas antes da chegada da equipe de aplicadores.</p>
+            </article>
+            <article class="flow-step">
+              <span class="flow-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-check"></use>
+                </svg></span>
+              <h3>Autenticação prévia</h3>
+              <p>Login individual dos alunos nos tablets antes de os dispositivos entrarem na sala de aula.</p>
+            </article>
+          </div>
+
+          <div class="statement">Nada entra na sala sem conferência: insumos, equipamentos e logins são validados na saída
+            e novamente no local.</div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 10 · MÓDULO 1 · DURANTE A APLICAÇÃO
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Durante a aplicação" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 07 de 08</p>
+                <h2>Aplicação e conduta técnica — durante a aplicação</h2>
+                <p class="lead">Em sala, o técnico garante custódia, suporte e ritmo — sem interferir na condução pedagógica
+                  do professor.</p>
+              </div>
+              <span class="pill pill--brand">POP 4.2</span>
+            </div>
+          </div>
+
+          <div class="cols-4">
+            <article class="card">
+              <span class="icon-box icon-box--brand pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-tablet"></use>
+                </svg></span>
+              <h3>Custódia</h3>
+              <p>Todos os tablets sob guarda até o encerramento.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--teal pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-shield"></use>
+                </svg></span>
+              <h3>Suporte contínuo</h3>
+              <p>Prontidão para intercorrências operacionais e tecnológicas.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--amber pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-clock"></use>
+                </svg></span>
+              <h3>Ronda</h3>
+              <p>A cada 30 min. Porta fechada: a cada 60 min.</p>
+            </article>
+            <article class="card">
+              <span class="icon-box icon-box--coral pillar-icon"><svg class="icon" aria-hidden="true">
+                  <use href="#i-target"></use>
+                </svg></span>
+              <h3>Ritmo</h3>
+              <p>Proibido apressar o encerramento da prova.</p>
+            </article>
+          </div>
+
+          <div class="callout callout--amber callout--compact">
+            <span class="callout-icon"><svg class="icon" aria-hidden="true">
+                <use href="#i-alert"></use>
+              </svg></span>
+            <div><strong>Atenção</strong>
+              <p>Os tablets destinados a alunos ausentes também ficam sob custódia. O tempo da prova é gerido pelo
+                professor ou aplicador, conforme as diretrizes pedagógicas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 11 · MÓDULO 1 · PÓS-APLICAÇÃO
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Pós-aplicação" data-section="Módulo 1">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">Módulo 1 · POP · 08 de 08</p>
+                <h2>Aplicação e conduta técnica — pós-aplicação</h2>
+                <p class="lead">Recolher, sincronizar, formalizar e conferir: o ciclo só termina quando os dados sobem e o
+                  inventário fecha.</p>
+              </div>
+              <span class="pill pill--brand">POP 4.3</span>
+            </div>
+          </div>
+
+          <div class="pop-grid-2">
+            <div class="pop-block">
+              <h3>Encerramento e sincronização</h3>
+              <ol class="pop-list pop-list--numbered">
+                <li><strong>Recolhimento concentrado:</strong> ao término da prova, recolher todos os equipamentos e
+                  centralizá-los na Sala Polo designada.</li>
+                <li><strong>Sincronização de dados:</strong> executar o upload dos resultados e auditar a correspondência
+                  entre alunos presentes e registros sincronizados.</li>
+                <li><strong>Comunicação de status:</strong> após sincronizar cada turma, reportar no grupo oficial do
+                  Projeto INNOV o nome da escola, a turma e a quantidade de avaliações subidas.</li>
+                <li><strong>Matriz de responsabilidade:</strong> com aplicador remunerado, a sincronização é do próprio
+                  aplicador; nas demais situações, é do técnico INNOV.</li>
+              </ol>
+            </div>
+
+            <div class="pop-block">
+              <h3>Formalização e fechamento</h3>
+              <ol class="pop-list pop-list--numbered pop-list--continue-5">
+                <li><strong>Formalização operacional:</strong> assinaturas do aplicador e do diretor da unidade escolar na
+                  Ata de Aplicação.</li>
+                <li><strong>Inventário de fechamento:</strong> conferência quantitativa final dos equipamentos, com paridade
+                  exata em relação ao inventário inicial.</li>
+                <li><strong>Encerramento do ciclo:</strong> informar a conclusão total dos trabalhos à coordenação central
+                  e aguardar as orientações para liberação da equipe.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="callout callout--brand callout--compact">
+            <span class="callout-icon"><svg class="icon" aria-hidden="true">
+                <use href="#i-flag"></use>
+              </svg></span>
+            <div><strong>Critério de encerramento</strong>
+              <p>Dados sincronizados, ata assinada e inventário fechado. Só então a coordenação orienta a liberação da
+                equipe.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 04 · MÓDULO 2 · DIRETRIZES E DÚVIDAS
+           ============================================================ -->
+      <section class="slide slide--cover slide--dark module-cover" data-theme="dark" data-title="Módulo 2 · Diretrizes e Dúvidas" data-section="Módulo 2">
+        <span class="cover-glow" aria-hidden="true"></span>
+        <span class="cover-grid" aria-hidden="true"></span>
+        <span class="cover-watermark" aria-hidden="true">02</span>
+
+        <div class="wrap cover-wrap">
+          <div class="cover-top">
+            <div class="cover-brand">
+              <span class="cover-brand-mark">InnovEdu</span>
+              <span class="cover-brand-sub">Soluções Educativas</span>
+            </div>
+            <span class="cover-year">Módulo 02 · 2026/27</span>
+          </div>
+
+          <div class="cover-main">
+            <p class="cover-eyebrow">Módulo 02 · Diretrizes e Dúvidas</p>
+            <h1>Diretrizes<br><span class="grad-text">e Dúvidas</span></h1>
+            <p class="cover-period">
+              Alicerces internos <span class="sep">·</span> Dúvidas frequentes <span class="sep">·</span> Escalação e conduta
+            </p>
+            <p class="cover-desc">
+              Os alicerces que sustentam a operação, as respostas padronizadas e o caminho correto para escalar o que foge do POP.
+            </p>
+
+            <div class="module-cards module-cards--3">
+              <article class="module-card">
+                <span class="module-card-num">1</span>
+                <h3>Alicerces internos</h3>
+                <p class="module-card-meta">As regras-base que valem em qualquer escola</p>
+              </article>
+              <article class="module-card">
+                <span class="module-card-num">2</span>
+                <h3>Dúvidas frequentes</h3>
+                <p class="module-card-meta">Respostas padronizadas para o campo</p>
+              </article>
+              <article class="module-card">
+                <span class="module-card-num">3</span>
+                <h3>Escalação e conduta</h3>
+                <p class="module-card-meta">Quando parar, a quem recorrer e como agir</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-hint">
+              <kbd>←</kbd><kbd>→</kbd> navegar
+              <span class="hint-sep"></span>
+              <kbd>I</kbd> índice
+            </div>
+            <span class="module-progress">Módulo 02 de 03</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 05 · MÓDULO 3 · MAPEAMENTO
+           ============================================================ -->
+      <section class="slide slide--cover slide--dark module-cover" data-theme="dark" data-title="Módulo 3 · Mapeamento" data-section="Módulo 3">
+        <span class="cover-glow" aria-hidden="true"></span>
+        <span class="cover-grid" aria-hidden="true"></span>
+        <span class="cover-watermark" aria-hidden="true">03</span>
+
+        <div class="wrap cover-wrap">
+          <div class="cover-top">
+            <div class="cover-brand">
+              <span class="cover-brand-mark">InnovEdu</span>
+              <span class="cover-brand-sub">Soluções Educativas</span>
+            </div>
+            <span class="cover-year">Módulo 03 · 2026/27</span>
+          </div>
+
+          <div class="cover-main">
+            <p class="cover-eyebrow">Módulo 03 · Mapeamento</p>
+            <h1>Mapeamento<br><span class="grad-text">de Escolas</span></h1>
+            <p class="cover-period">
+              Escolas de Pão de Açúcar <span class="sep">·</span> Logística da aplicação
+            </p>
+            <p class="cover-desc">
+              O que precisa estar definido antes da saída e conferido na volta, da rota ao checklist de bolso.
+            </p>
+
+            <div class="module-cards module-cards--2">
+              <article class="module-card">
+                <span class="module-card-num">1</span>
+                <h3>Escolas de Pão de Açúcar</h3>
+                <p class="module-card-meta">Unidades, turmas, modalidade e regras de acesso</p>
+              </article>
+              <article class="module-card">
+                <span class="module-card-num">2</span>
+                <h3>Logística da aplicação</h3>
+                <p class="module-card-meta">Linha do tempo, kit de campo e checklist de bolso</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-hint">
+              <kbd>←</kbd><kbd>→</kbd> navegar
+              <span class="hint-sep"></span>
+              <kbd>I</kbd> índice
+            </div>
+            <span class="module-progress">Módulo 03 de 03</span>
+          </div>
+        </div>
+      </section>
+
+    </article>
   </main>
 
   <!-- ================================================================
@@ -392,7 +932,7 @@
         </svg>
       </button>
       <span class="deck-count" aria-live="polite"><span id="deck-current">01</span><span class="sep">/</span><span
-          id="deck-total">05</span></span>
+          id="deck-total">13</span></span>
       <button class="deck-btn deck-btn--nav" id="deck-next" type="button" aria-label="Próximo slide"
         title="Próximo (→)">
         <svg class="icon" aria-hidden="true">

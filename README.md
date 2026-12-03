@@ -34,13 +34,15 @@ Setor Operacional - <Nome> - AAAA-MM-DD
 | Pasta | Descrição | Slides |
 |-------|-----------|--------|
 | `Setor Operacional - POP - Apresentação - 2026-11-09/` | Planejamento trimestral POP (ciclo 4) | 24 slides |
-| `Setor Operacional - Treinamento - 2026-12-02/` | Treinamento interno — POP, Diretrizes e Dúvidas, Mapeamento | 5 slides |
+| `Setor Operacional - Treinamento - 2026-12-02/` | Treinamento interno — POP, Diretrizes e Dúvidas, Mapeamento | 13 slides |
 
 ### Conteúdo de cada pasta de apresentação
 
 | Arquivo/Pasta | Função |
 |---------------|--------|
-| `index.html` | Apresentação HTML com todos os slides |
+| `index.html` | Apresentação HTML com todos os slides (no Treinamento, é gerado) |
+| `index.template.html` | *(Treinamento)* Casca do deck: head, ícones, cabeçalho, rodapé e índice |
+| `sections/` | *(Treinamento)* Um arquivo `.html` por slide |
 | `assets/` | CSS, JS e imagens da apresentação |
 
 ---
@@ -51,16 +53,47 @@ Setor Operacional - <Nome> - AAAA-MM-DD
 
 Apresentação principal do planejamento operacional do Setor Operacional da InnovEdu, organizada em módulos: definição do setor, preparação & logística, tablets, TACE, laboratórios móveis, suporte tecnológico, atendimento municipal, POP (procedimentos operacionais padrão), planejamento trimestral e encerramento.
 
-**Treinamento Interno — Rumo à Pão de Açúcar**
+**Treinamento Interno — Setor Operacional**
 
 Apresentação de treinamento da equipe do Setor Operacional, composta por:
 - Capa principal: Rumo à Pão de Açúcar
+- Visão geral: O que você precisa dominar
 - Capa do Módulo 1 — Processos Operacionais Padrão (POP)
+- 1.1 O que vamos fazer e onde
+- 1.2 Provas em tablets
+- Configuração e provisionamento dos dispositivos
+- Redimensionamento e reserva de equipamentos
+- Protocolo de preparação geral e suporte logístico
+- Aplicação e conduta técnica — pré-aplicação
+- Aplicação e conduta técnica — durante a aplicação
+- Aplicação e conduta técnica — pós-aplicação
 - Capa do Módulo 2 — Diretrizes e Dúvidas
 - Capa do Módulo 3 — Mapeamento de escolas e logística
-- Considerações finais
 
 Não há dependências de servidor, build ou instalação: basta abrir o `index.html` no navegador.
+
+---
+
+## 🧩 Edição por seções (Treinamento Interno)
+
+O `index.html` do Treinamento Interno é **gerado** a partir de duas partes:
+
+- `index.template.html` — casca fixa do deck (head, ícones, cabeçalho, rodapé e índice)
+- `sections/NN-nome.html` — um arquivo por slide, com a `<section>` daquela página
+
+Para alterar um slide, edite apenas o arquivo da seção correspondente e rode, na raiz do projeto:
+
+```bash
+python scripts/build_deck.py
+```
+
+A ordem dos slides é a ordem alfabética dos arquivos em `sections/`. Para reordenar, renomeie os arquivos (ex.: `03-...` → `30-...`). Para remontar automaticamente a cada alteração:
+
+```bash
+python scripts/build_deck.py --watch
+```
+
+O `index.html` continua sendo um arquivo único e abre direto no navegador — não é preciso servidor.
 
 ---
 
@@ -100,7 +133,8 @@ Referência oficial: [webslides.tv](https://webslides.tv/)
 ## ✅ O que já está pronto
 
 - ✅ Apresentação POP com 24 slides e hierarquia visual
-- ✅ Apresentação de treinamento interno com 5 slides
+- ✅ Apresentação de treinamento interno com 13 slides
+- ✅ Treinamento organizado em seções reutilizáveis (`sections/`) com build automático
 - ✅ Navegação por teclado, swipe e botões de controle
 - ✅ Barra de progresso e contador de slides
 - ✅ Índice navegável gerado automaticamente a partir de `data-title` / `data-section`
@@ -124,9 +158,11 @@ Referência oficial: [webslides.tv](https://webslides.tv/)
 ## 🎨 Personalização
 
 - **Cores:** edite os tokens CSS em `assets/css/deck.css` (seção `:root`).
-- **Textos e dados:** edite diretamente o `index.html` dentro das `<section>` correspondentes.
+- **Textos e dados (POP):** edite diretamente o `index.html` dentro das `<section>` correspondentes.
+- **Textos e dados (Treinamento):** edite `sections/NN-nome.html` e rode `python scripts/build_deck.py`.
 - **Favicon:** substitua `assets/img/favicon.svg`.
-- **Ordem dos slides:** mova os blocos `<section>` dentro de `<article id="webslides">` e ajuste o número nos comentários.
+- **Ordem dos slides (POP):** mova os blocos `<section>` dentro de `<article id="webslides">`.
+- **Ordem dos slides (Treinamento):** renomeie os arquivos em `sections/` e rode o build.
 
 ---
 
@@ -158,6 +194,8 @@ Referência oficial: [webslides.tv](https://webslides.tv/)
 |--------|------|------------|
 | 1.0.0 | Nov/2026 | Primeira versão com 24 slides do planejamento trimestral POP |
 | 1.1.0 | Dez/2026 | Adição da apresentação de treinamento interno (5 slides) |
+| 1.2.0 | Dez/2026 | Treinamento interno organizado em seções (`sections/`) com script de build |
+| 1.3.0 | Dez/2026 | Módulo 1 do treinamento desdobrado em 8 páginas (POP, tablets e aplicação) |
 
 ---
 
