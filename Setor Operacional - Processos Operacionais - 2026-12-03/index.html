@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6B25D6">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <title>Processos Operacionais — InnovEdu</title>
+  <meta name="description"
+    content="Processos Operacionais do Setor Operacional InnovEdu: POP, checklists, protocolos e manuais de campo.">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/logo.PNG">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --brand: #6B25D6;
+      --brand-dark: #4C1BAE;
+      --brand-light: #A755F7;
+      --accent: #FF3B9E;
+      --accent-light: #FFD1DC;
+      --bg: #0D061A;
+      --bg-elevated: #160D26;
+      --bg-card: #1A1030;
+      --fg: #F3EBFF;
+      --fg-muted: #B9A8D9;
+      --border: #2D1B4E;
+      --shadow: 0 20px 50px -15px rgba(107, 37, 214, 0.35);
+      --shadow-hover: 0 30px 70px -20px rgba(107, 37, 214, 0.5);
+      --radius: 16px;
+      --radius-sm: 8px;
+      --transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after { box-sizing: border-box; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+
+    /* Background */
+    .bg-atmosphere {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+    }
+    .bg-atmosphere::before,
+    .bg-atmosphere::after {
+      content: ''; position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.15;
+      animation: float 20s ease-in-out infinite;
+    }
+    .bg-atmosphere::before { width: 600px; height: 600px; top: -100px; right: -100px; background: radial-gradient(circle, var(--brand) 0%, transparent 70%); }
+    .bg-atmosphere::after { width: 500px; height: 500px; bottom: -150px; left: -150px; background: radial-gradient(circle, var(--accent) 0%, transparent 70%); animation-delay: -10s; }
+    @keyframes float { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(30px,-20px) scale(1.05)} }
+
+    .bg-grid {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.03;
+      background-image: linear-gradient(rgba(255,255,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.5) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(13, 6, 26, 0.95); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0.75rem 1rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--fg); flex-shrink: 0; }
+    .brand-logo { flex-shrink: 0; height: 32px; width: auto; }
+    .brand-sub { font-size: 0.65rem; font-weight: 600; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+
+    .header-nav { display: flex; align-items: center; gap: 0.75rem; }
+    .header-nav-link { font-size: 0.8125rem; font-weight: 500; color: var(--fg-muted); text-decoration: none; padding: 0.375rem 0.75rem; border-radius: var(--radius-sm); transition: all var(--transition); white-space: nowrap; }
+    .header-nav-link:hover { color: var(--brand-light); background: rgba(167,85,247,0.1); }
+
+    /* Main */
+    .site-main {
+      position: relative; z-index: 10; padding: 72px 1.5rem 4rem; max-width: 1200px; margin: 0 auto;
+    }
+
+    .hero { text-align: center; padding: 3rem 1rem 2rem; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; font-weight: 600; color: var(--accent-light); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 1rem; }
+    .hero-eyebrow::before { content: ''; width: 40px; height: 2px; background: linear-gradient(90deg, var(--brand-light), var(--accent)); }
+    .hero-title { margin: 0 0 1rem; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; background: linear-gradient(180deg, var(--fg) 0%, var(--accent-light) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero-desc { margin: 0 auto; max-width: 600px; font-size: 1.125rem; color: var(--fg-muted); line-height: 1.7; }
+
+    /* Sections */
+    .section-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+    .section-title { margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.5rem; }
+    .section-count { font-size: 0.875rem; color: var(--fg-muted); }
+
+    /* Process cards */
+    .processes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; align-items: stretch; }
+    .process-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition); height: 100%; }
+    .process-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: var(--brand-light); }
+    .process-link { display: flex; flex-direction: column; text-decoration: none; color: inherit; height: 100%; }
+    .process-cover { aspect-ratio: 16 / 10; width: 100%; overflow: hidden; flex-shrink: 0; background: linear-gradient(135deg, var(--bg-elevated) 0%, var(--bg-card) 100%); position: relative; }
+    .process-cover::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(167,85,247,0.05) 0%, rgba(255,59,158,0.05) 100%); opacity: 1; transition: opacity 0.3s ease; }
+    .process-cover.loaded::before { opacity: 0; }
+    .process-cover svg { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+    .process-card:hover .process-cover svg { transform: scale(1.02); }
+    .process-badge { position: absolute; top: 1rem; left: 1rem; z-index: 2; display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.375rem 0.75rem; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: 999px; background: rgba(13,6,26,0.9); border: 1px solid var(--border); backdrop-filter: blur(8px); }
+    .process-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+    .process-info { padding: 1rem 1.25rem 1.25rem; display: flex; flex-direction: column; flex-grow: 1; justify-content: flex-start; }
+    .process-title { margin: 0 0 0.375rem; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.125rem; line-height: 1.3; color: var(--fg); }
+    .process-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; font-size: 0.75rem; color: var(--fg-muted); }
+    .process-tag { font-weight: 600; padding: 0.2rem 0.5rem; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border); color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .process-tag--primary { background: linear-gradient(90deg, rgba(167,85,247,0.2), rgba(255,59,158,0.2)); border-color: var(--brand-light); color: var(--accent-light); }
+    .process-desc { margin: 0 0 auto; font-size: 0.875rem; color: var(--fg-muted); line-height: 1.5; flex-grow: 1; }
+    .process-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .process-author { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8125rem; color: var(--fg-muted); }
+    .process-author strong { color: var(--brand-light); }
+    .process-cta { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; font-weight: 600; color: var(--brand-light); transition: gap var(--transition); }
+    .process-cta svg { width: 20px; height: 20px; transition: transform var(--transition); }
+    .process-card:hover .process-cta svg { transform: translateX(4px); }
+
+    /* Footer */
+    .site-footer { position: relative; z-index: 10; padding: 2rem 1.5rem 1.5rem; border-top: 1px solid var(--border); background: var(--bg-elevated); margin-top: auto; }
+    .footer-content { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
+    .footer-brand { display: inline-flex; align-items: center; gap: 0.75rem; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1rem; color: var(--fg); }
+    .footer-logo { height: 32px; width: auto; flex-shrink: 0; }
+    .footer-nav { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; justify-content: center; }
+    .footer-nav-link { font-size: 0.8125rem; font-weight: 500; color: var(--fg-muted); text-decoration: none; transition: color var(--transition); white-space: nowrap; }
+    .footer-nav-link:hover { color: var(--brand-light); }
+    .footer-divider { color: var(--border); }
+    .footer-text { margin: 0; font-size: 0.75rem; color: var(--fg-muted); text-align: center; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .site-header { padding: 0.5rem 0.75rem; }
+      .header-inner { padding: 0.5rem 0.75rem; gap: 0.75rem; }
+      .brand-sub { display: none; }
+      .brand-logo { height: 28px; }
+      .site-main { padding: 68px 0.75rem 3rem; }
+      .hero { padding: 1.5rem 0.5rem 1rem; }
+      .hero-title { font-size: 1.75rem; }
+      .hero-desc { font-size: 0.9375rem; }
+      .section-title { font-size: 1.25rem; }
+      .processes-grid { grid-template-columns: 1fr; }
+      .footer-nav { gap: 1rem; }
+      .footer-nav-link { font-size: 0.75rem; }
+      .footer-text { font-size: 0.7rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg-atmosphere" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="brand" aria-label="InnovEdu - Página inicial">
+        <img src="../assets/logo.PNG" alt="" class="brand-logo" aria-hidden="true" width="128" height="32">
+        <span class="brand-sub">Processos Operacionais</span>
+      </a>
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="../index.html" class="header-nav-link">← Voltar ao CRO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-eyebrow">Setor Operacional</p>
+      <h1 id="hero-title" class="hero-title">Processos <span class="grad">Operacionais</span></h1>
+      <p class="hero-desc">Documentos oficiais, POP, checklists e protocolos padronizados para execução de avaliações impressas e digitais nas redes municipais parceiras.</p>
+    </section>
+
+    <section class="section" aria-labelledby="processes-title">
+      <header class="section-head">
+        <h2 id="processes-title" class="section-title">Documentos Disponíveis</h2>
+        <span class="section-count">1 processo publicado</span>
+      </header>
+
+      <div class="processes-grid" role="list">
+        <!-- POP Document -->
+        <article class="process-card" role="listitem">
+          <a href="Setor Operacional - POP - Documento - 2026-12-03/index.html" class="process-link" aria-label="Abrir POP - Procedimentos Operacionais Padrão">
+            <div class="process-cover" aria-hidden="true" data-cover-src="../assets/capa-pop.svg"></div>
+            <span class="process-badge">POP Oficial</span>
+            <div class="process-info">
+              <h3 class="process-title">POP — Gestão e Execução de Avaliações</h3>
+              <div class="process-meta">
+                <span class="process-tag process-tag--primary">Documento Vertical</span>
+                <span class="process-tag">Leitura Mobile</span>
+                <span class="process-tag">PDF/Print Ready</span>
+              </div>
+              <p class="process-desc">Procedimentos Operacionais Padrão completos para preparação, logística, aplicação e encerramento de avaliações impressas e digitais. Versão vertical otimizada para leitura no celular e impressão.</p>
+              <div class="process-footer">
+                <div class="process-author">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <strong>Autor:</strong> Kristhofee Felipe Ferreira da Silva
+                </div>
+                <span class="process-cta">
+                  Abrir documento
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-content">
+      <p class="footer-brand">
+        <img src="../assets/logo.PNG" alt="" class="footer-logo" aria-hidden="true">
+        <span>Processos Operacionais</span>
+      </p>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="../index.html" class="footer-nav-link">Central de Recursos</a>
+        <span class="footer-divider" aria-hidden="true">|</span>
+        <a href="Setor Operacional - POP - Documento - 2026-12-03/index.html" class="footer-nav-link">Ver POP</a>
+      </nav>
+      <p class="footer-text">Setor Operacional · InnovEdu Soluções Educativas · Dezembro 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    // Lazy load cover SVGs
+    const coverObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const cover = entry.target;
+          const src = cover.dataset.coverSrc;
+          if (src && !cover.dataset.loaded) {
+            fetch(src)
+              .then(r => r.text())
+              .then(html => {
+                cover.innerHTML = html;
+                cover.dataset.loaded = 'true';
+                cover.classList.add('loaded');
+              })
+              .catch(() => {
+                cover.style.background = 'linear-gradient(135deg, var(--bg-elevated), var(--bg-card))';
+              });
+            obs.unobserve(cover);
+          }
+        }
+      });
+    }, { rootMargin: '100px' });
+
+    document.querySelectorAll('.process-cover[data-cover-src]').forEach(cover => {
+      coverObserver.observe(cover);
+    });
+
+    // Keyboard navigation
+    document.querySelectorAll('.process-card').forEach(card => {
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const link = card.querySelector('a[href]');
+          if (link) link.click();
+        }
+      });
+    });
+
+    // Respect prefers-reduced-motion
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (prefersReducedMotion.matches) {
+      document.documentElement.style.setProperty('--transition', '0.01ms');
+    }
+  </script>
+</body>
+</html>
