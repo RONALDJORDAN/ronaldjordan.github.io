@@ -7,19 +7,30 @@ __pycache__/
 *.log
 firebase-debug.log
 
-# Scripts (keep build_deck.py)
+# Scripts (keep build_deck.py tracked)
 scripts/*
 !scripts/build_deck.py
-
-# Docs
-docs/
 
 # Anotações locais (não publicar)
 Setor Operacional - Logistica/anotacoes/
 
-# Kilo config
+# Kilo config (extensão de agente, não publicar)
 .kilo/
 
 # OS
 .DS_Store
 Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Vite (do not track dependencies)
+node_modules/
+maps/node_modules/
+maps/maps/node_modules/
+
+# Do not ignore built dist (served by GitHub Pages)
+!maps/dist/

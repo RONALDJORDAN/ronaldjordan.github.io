@@ -4697,6 +4697,63 @@ kbd {
 .route-table tbody tr:last-child td { border-bottom: 0; }
 .route-school { font-weight: 600; color: var(--ink); display: block; }
 .route-tech { color: var(--ink-2); font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   TURN CARD · PILHA VERTICAL POR TURNO (MANHÃ SOBRE TARDE)
+   -------------------------------------------------------------------------- */
+.turn-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 1.4rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.turn-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.turn-card__head--manha {
+  background: linear-gradient(180deg, rgba(107, 37, 214, 0.06) 0%, rgba(255,255,255,0) 100%);
+  border-top: 3px solid var(--teal);
+}
+
+.turn-card__head--tarde {
+  background: linear-gradient(180deg, rgba(255, 59, 158, 0.06) 0%, rgba(255,255,255,0) 100%);
+  border-top: 3px solid var(--brand);
+}
+
+.turn-icon {
+  flex: 0 0 auto;
+}
+
+.turn-label {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--ink);
+  display: block;
+}
+
+.turn-count {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: .1rem;
+}
+
+.turn-card__body {
+  padding: 1.2rem 1.4rem;
+}
+
 .route-note-badge {
   display: inline-flex;
   align-items: center;

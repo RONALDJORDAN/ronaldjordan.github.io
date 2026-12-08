@@ -1,0 +1,292 @@
+[
+  {
+    "id": "LOG-001",
+    "inep": "27006166",
+    "ibge": "2706406",
+    "data": "2026-12-07",
+    "periodo": "manhã",
+    "tecnico": "Kristhofee, Tharcísio, Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Jaime de Altavilla · 3 turmas · 98 alunos"
+  },
+  {
+    "id": "LOG-002",
+    "inep": "27006131",
+    "ibge": "2706406",
+    "data": "2026-12-07",
+    "periodo": "manhã",
+    "tecnico": "Alicia, Otávio",
+    "status": "agendado",
+    "observacao": "U.M.E. Ana Tereza de Jesus · 5 turmas · 60 alunos"
+  },
+  {
+    "id": "LOG-003",
+    "inep": "",
+    "ibge": "2706406",
+    "data": "2026-12-07",
+    "periodo": "manhã",
+    "tecnico": "Joabes, João",
+    "status": "agendado",
+    "observacao": "U.M.E. José Tavares de Castro · 4 turmas · 52 alunos"
+  },
+  {
+    "id": "LOG-004",
+    "inep": "27006433",
+    "ibge": "2706406",
+    "data": "2026-12-07",
+    "periodo": "manhã",
+    "tecnico": "Jordan, Joyce, Guilherme",
+    "status": "agendado",
+    "observacao": "U.M.E. Monsenhor Lyra · 6 turmas · 102 alunos"
+  },
+  {
+    "id": "LOG-005",
+    "inep": "27006379",
+    "ibge": "2706406",
+    "data": "2026-12-07",
+    "periodo": "tarde",
+    "tecnico": "Kamila, Kristhofee",
+    "status": "agendado",
+    "observacao": "U.M.E. Lindauro Costa · 5 turmas · 76 alunos"
+  },
+  {
+    "id": "LOG-006",
+    "inep": "27006212",
+    "ibge": "2706406",
+    "data": "2026-12-07",
+    "periodo": "tarde",
+    "tecnico": "João, Alicia",
+    "status": "agendado",
+    "observacao": "U.M.E. Ver. Antônio Machado Guimarães · 5 turmas · 57 alunos"
+  },
+  {
+    "id": "LOG-007",
+    "inep": "27006182",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "Alicia, Otávio",
+    "status": "agendado",
+    "observacao": "U.M.E. José Gonçalves de Andrade · 4 turmas · 61 alunos"
+  },
+  {
+    "id": "LOG-008",
+    "inep": "27006182",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "tarde",
+    "tecnico": "Alicia, Otávio",
+    "status": "agendado",
+    "observacao": "U.M.E. José Gonçalves de Andrade · 5 turmas · 116 alunos"
+  },
+  {
+    "id": "LOG-009",
+    "inep": "",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "Kamila",
+    "status": "agendado",
+    "observacao": "U.M.E. Campo Novo · 2 turmas · 41 alunos"
+  },
+  {
+    "id": "LOG-010",
+    "inep": "",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "tarde",
+    "tecnico": "Kamila",
+    "status": "agendado",
+    "observacao": "U.M.E. Campo Novo · 2 turmas · 40 alunos"
+  },
+  {
+    "id": "LOG-011",
+    "inep": "27047873",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "Jordan, Marcone, Emelly",
+    "status": "agendado",
+    "observacao": "U.M.E. Ministro Augusto de Freitas Machado · 5 turmas · 152 alunos"
+  },
+  {
+    "id": "LOG-012",
+    "inep": "27047873",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "tarde",
+    "tecnico": "Jordan, Marcone, Emelly",
+    "status": "agendado",
+    "observacao": "U.M.E. Ministro Augusto de Freitas Machado · 4 turmas · 118 alunos"
+  },
+  {
+    "id": "LOG-013",
+    "inep": "27220389",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "Joabes, Joyce",
+    "status": "agendado",
+    "observacao": "U.M.E. Pedro Soares dos Prazeres · 4 turmas · 69 alunos"
+  },
+  {
+    "id": "LOG-014",
+    "inep": "27220389",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "tarde",
+    "tecnico": "Joabes, Joyce",
+    "status": "agendado",
+    "observacao": "U.M.E. Pedro Soares dos Prazeres · 6 turmas · 133 alunos"
+  },
+  {
+    "id": "LOG-015",
+    "inep": "27006468",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "Kristhofee, Tharcísio",
+    "status": "agendado",
+    "observacao": "U.M.E. São Miguel · 5 turmas · 92 alunos"
+  },
+  {
+    "id": "LOG-016",
+    "inep": "27006077",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "João, Guilherme",
+    "status": "agendado",
+    "observacao": "U.M.E. Sítio João Leite · 4 turmas · 53 alunos"
+  },
+  {
+    "id": "LOG-017",
+    "inep": "27006077",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "tarde",
+    "tecnico": "João, Guilherme",
+    "status": "agendado",
+    "observacao": "U.M.E. Sítio João Leite · 5 turmas · 138 alunos"
+  },
+  {
+    "id": "LOG-018",
+    "inep": "",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "manhã",
+    "tecnico": "Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Júlio Damasceno Ribeiro · 2 turmas · 21 alunos"
+  },
+  {
+    "id": "LOG-019",
+    "inep": "",
+    "ibge": "2706406",
+    "data": "2026-12-09",
+    "periodo": "tarde",
+    "tecnico": "Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Júlio Damasceno Ribeiro · 3 turmas · 37 alunos"
+  },
+  {
+    "id": "LOG-020",
+    "inep": "27006573",
+    "ibge": "2706406",
+    "data": "2026-12-10",
+    "periodo": "manhã",
+    "tecnico": "Kamila, Tharcísio",
+    "status": "agendado",
+    "observacao": "U.M.E. Prof.ª Maria Celeste M. de Andrade · 3 turmas · 31 alunos"
+  },
+  {
+    "id": "LOG-021",
+    "inep": "27006352",
+    "ibge": "2706406",
+    "data": "2026-12-10",
+    "periodo": "manhã",
+    "tecnico": "Alicia, Joabes, João",
+    "status": "agendado",
+    "observacao": "U.M.E. Cap. Manoel Rego · 5 turmas · 100 alunos"
+  },
+  {
+    "id": "LOG-022",
+    "inep": "27006352",
+    "ibge": "2706406",
+    "data": "2026-12-10",
+    "periodo": "tarde",
+    "tecnico": "Alicia, Joabes, João",
+    "status": "agendado",
+    "observacao": "U.M.E. Cap. Manoel Rego · 5 turmas · 109 alunos"
+  },
+  {
+    "id": "LOG-023",
+    "inep": "27222756",
+    "ibge": "2706406",
+    "data": "2026-12-10",
+    "periodo": "manhã",
+    "tecnico": "Jordan, Emelly, Otávio, Kristhofee, Joyce, Marcone, Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Prof.ª Maria Tavares Pinto · 13 turmas · 408 alunos"
+  },
+  {
+    "id": "LOG-024",
+    "inep": "27222756",
+    "ibge": "2706406",
+    "data": "2026-12-10",
+    "periodo": "tarde",
+    "tecnico": "Jordan, Emelly, Otávio, Kristhofee, Joyce, Marcone, Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Prof.ª Maria Tavares Pinto · 6 turmas · 152 alunos"
+  },
+  {
+    "id": "LOG-025",
+    "inep": "27006530",
+    "ibge": "2706406",
+    "data": "2026-12-11",
+    "periodo": "manhã",
+    "tecnico": "Kamila, João, Joabes",
+    "status": "agendado",
+    "observacao": "U.M.E. Ronalco dos Anjos · 3 turmas · 57 alunos"
+  },
+  {
+    "id": "LOG-026",
+    "inep": "27006530",
+    "ibge": "2706406",
+    "data": "2026-12-11",
+    "periodo": "tarde",
+    "tecnico": "Kamila, João, Joabes",
+    "status": "agendado",
+    "observacao": "U.M.E. Ronalco dos Anjos · 4 turmas · 92 alunos"
+  },
+  {
+    "id": "LOG-027",
+    "inep": "27006549",
+    "ibge": "2706406",
+    "data": "2026-12-11",
+    "periodo": "manhã",
+    "tecnico": "Jordan, Kristhofee, Otávio, Joyce, Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Senador Rui Palmeira · 12 turmas · 308 alunos"
+  },
+  {
+    "id": "LOG-028",
+    "inep": "27006549",
+    "ibge": "2706406",
+    "data": "2026-12-11",
+    "periodo": "tarde",
+    "tecnico": "Jordan, Kristhofee, Otávio, Joyce, Brenda",
+    "status": "agendado",
+    "observacao": "U.M.E. Senador Rui Palmeira · 12 turmas · 274 alunos"
+  },
+  {
+    "id": "LOG-029",
+    "inep": "27006336",
+    "ibge": "2706406",
+    "data": "2026-12-11",
+    "periodo": "manhã",
+    "tecnico": "Kamila, Marcone",
+    "status": "agendado",
+    "observacao": "U.M.E. Prof. Manoel Alves · 5 turmas · 31 alunos"
+  }
+]

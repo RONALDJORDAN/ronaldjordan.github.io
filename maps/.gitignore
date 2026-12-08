@@ -1,0 +1,113 @@
+# ==========================================================================
+# Mapa Escolar /Municipios (maps) — .gitignore
+# Stack: Vite 6 + React 18 + Leaflet + Leaflet.markercluster (MPA)
+# Deploy: build local (vite build -> dist/)
+# ==========================================================================
+
+# --------------------------------------------------------------------------
+# 1. Dependencias
+# --------------------------------------------------------------------------
+node_modules/
+.pnpm-store/
+.yarn/
+.pnp.*
+# Lockfiles alternativos (o repo usa package-lock.json)
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# --------------------------------------------------------------------------
+# 2. Build / saida
+# --------------------------------------------------------------------------
+dist/
+dist-ssr/
+build/
+out/
+*.local
+*.zip
+*.tar.gz
+
+# --------------------------------------------------------------------------
+# 3. Cache e artefatos temporarios
+# --------------------------------------------------------------------------
+.cache/
+.vite/
+node_modules/.vite/
+node_modules/.cache/
+*.tsbuildinfo
+vite.config.*.timestamp-*
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+
+# --------------------------------------------------------------------------
+# 4. Logs
+# --------------------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+firebase-debug.log
+firebase-debug.*.log
+
+# --------------------------------------------------------------------------
+# 5. Hosting / deploy
+# --------------------------------------------------------------------------
+.firebase/
+.firebaserc
+
+# --------------------------------------------------------------------------
+# 6. Ambiente, credenciais e segredos
+# --------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.template
+*.key
+*.pem
+*.pfx
+*.p12
+service-account*.json
+*.jks
+
+# --------------------------------------------------------------------------
+# 7. Testes e cobertura
+# --------------------------------------------------------------------------
+coverage/
+coverage-report/
+.nyc_output/
+*.lcov
+
+# --------------------------------------------------------------------------
+# 8. IDEs e ferramentas de agente (local)
+# --------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+.opencode/
+.opencode/node_modules/
+scratch/
+*.suo
+*.user
+*.swp
+*.swo
+*.code-workspace
+
+# --------------------------------------------------------------------------
+# 9. Sistema operacional
+# --------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
