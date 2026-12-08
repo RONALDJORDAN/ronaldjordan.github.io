@@ -1,0 +1,637 @@
+[
+  {
+    "id": "jaime-de-altavilla",
+    "nome": "U.M.E. Jaime de Altavilla",
+    "nomeCompleto": "Unidade Municipal de Ensino Jaime de Altavilla",
+    "dia": "07/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 3,
+        "alunos": 98,
+        "tecnicos": [
+          "Kristhofee",
+          "Tharcísio",
+          "Brenda"
+        ]
+      }
+    },
+    "lat": -9.671275,
+    "lon": -37.38246,
+    "endereco": "Povoado Impoeiras de Cima, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io",
+      "Google Maps"
+    ],
+    "rota": {
+      "distancia_km": 12.7,
+      "duracao_min": 13
+    }
+  },
+  {
+    "id": "ana-tereza-de-jesus",
+    "nome": "U.M.E. Ana Tereza de Jesus",
+    "nomeCompleto": "Unidade Municipal de Ensino Ana Tereza de Jesus",
+    "dia": "07/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 5,
+        "alunos": 60,
+        "tecnicos": [
+          "Alicia",
+          "Otávio"
+        ]
+      }
+    },
+    "lat": -9.682367,
+    "lon": -37.395332,
+    "endereco": "Povoado Meirus, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 10.9,
+      "duracao_min": 12
+    }
+  },
+  {
+    "id": "jose-tavares-de-castro",
+    "nome": "U.M.E. José Tavares de Castro",
+    "nomeCompleto": "Unidade Municipal de Ensino José Tavares de Castro",
+    "dia": "07/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 4,
+        "alunos": 52,
+        "tecnicos": [
+          "Joabes",
+          "João"
+        ]
+      }
+    },
+    "lat": -9.787,
+    "lon": -37.341083,
+    "endereco": "Povoado Jacarezinho, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 14.2,
+      "duracao_min": 22
+    }
+  },
+  {
+    "id": "monsenhor-lyra",
+    "nome": "U.M.E. Monsenhor Lyra",
+    "nomeCompleto": "Unidade Municipal de Ensino Monsenhor Lyra",
+    "dia": "07/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 6,
+        "alunos": 102,
+        "tecnicos": [
+          "Jordan",
+          "Joyce",
+          "Guilherme"
+        ]
+      }
+    },
+    "lat": -9.673888,
+    "lon": -37.37361,
+    "endereco": "Povoado Lagoa de Pedra, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io",
+      "OSM"
+    ],
+    "rota": {
+      "distancia_km": 13.7,
+      "duracao_min": 14
+    }
+  },
+  {
+    "id": "lindauro-costa",
+    "nome": "U.M.E. Lindauro Costa",
+    "nomeCompleto": "Unidade Municipal de Ensino Lindauro Costa",
+    "dia": "07/12",
+    "turnos": {
+      "Tarde": {
+        "turmas": 5,
+        "alunos": 76,
+        "tecnicos": [
+          "Kamila",
+          "Kristhofee"
+        ]
+      }
+    },
+    "lat": -9.812014,
+    "lon": -37.318513,
+    "endereco": "Rua Nova, Vila Alecrim, Zona Rural, Pão de Açúcar/AL, 57405-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 18.4,
+      "duracao_min": 28
+    }
+  },
+  {
+    "id": "ver-antonio-machado-guimaraes",
+    "nome": "U.M.E. Ver. Antônio Machado Guimarães",
+    "nomeCompleto": "Unidade Municipal Ver. Antônio Machado Guimarães",
+    "dia": "07/12",
+    "turnos": {
+      "Tarde": {
+        "turmas": 5,
+        "alunos": 57,
+        "tecnicos": [
+          "João",
+          "Alicia"
+        ]
+      }
+    },
+    "lat": null,
+    "lon": null,
+    "endereco": "Povoado Rua Nova, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "a confirmar",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "observacao": "Endereço confirmado em 2 sites; coordenada apenas no Google Maps (1 fonte), não incorporada.",
+    "rota": null
+  },
+  {
+    "id": "jose-goncalves-de-andrade",
+    "nome": "U.M.E. José Gonçalves de Andrade",
+    "nomeCompleto": "Unidade Municipal de Ensino José Gonçalves de Andrade",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 4,
+        "alunos": 61,
+        "tecnicos": [
+          "Alicia",
+          "Otávio"
+        ]
+      },
+      "Tarde": {
+        "turmas": 5,
+        "alunos": 116,
+        "tecnicos": [
+          "Alicia",
+          "Otávio"
+        ]
+      }
+    },
+    "lat": -9.6935069,
+    "lon": -37.3516409,
+    "endereco": "Povoado Machado, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io",
+      "OSM"
+    ],
+    "rota": {
+      "distancia_km": 16.5,
+      "duracao_min": 25
+    }
+  },
+  {
+    "id": "campo-novo",
+    "nome": "U.M.E. Campo Novo",
+    "nomeCompleto": "Unidade Municipal de Ensino Campo Novo",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 2,
+        "alunos": 41,
+        "tecnicos": [
+          "Kamila"
+        ]
+      },
+      "Tarde": {
+        "turmas": 2,
+        "alunos": 40,
+        "tecnicos": [
+          "Kamila"
+        ]
+      }
+    },
+    "lat": -9.661377,
+    "lon": -37.547898,
+    "endereco": "Sítio Campo Novo, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 26.2,
+      "duracao_min": 42
+    }
+  },
+  {
+    "id": "ministro-augusto-de-freitas-machado",
+    "nome": "U.M.E. Ministro Augusto de Freitas Machado",
+    "nomeCompleto": "Unidade Municipal de Ensino Ministro Augusto de Freitas Machado",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 5,
+        "alunos": 152,
+        "tecnicos": [
+          "Jordan",
+          "Marcone",
+          "Emelly"
+        ]
+      },
+      "Tarde": {
+        "turmas": 4,
+        "alunos": 118,
+        "tecnicos": [
+          "Jordan",
+          "Marcone",
+          "Emelly"
+        ]
+      }
+    },
+    "lat": -9.673005,
+    "lon": -37.377042,
+    "endereco": "Povoado Lagoa de Pedra, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 13.2,
+      "duracao_min": 14
+    }
+  },
+  {
+    "id": "pedro-soares-dos-prazeres",
+    "nome": "U.M.E. Pedro Soares dos Prazeres",
+    "nomeCompleto": "Unidade Municipal de Ensino Pedro Soares dos Prazeres",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 4,
+        "alunos": 69,
+        "tecnicos": [
+          "Joabes",
+          "Joyce"
+        ]
+      },
+      "Tarde": {
+        "turmas": 6,
+        "alunos": 133,
+        "tecnicos": [
+          "Joabes",
+          "Joyce"
+        ]
+      }
+    },
+    "lat": -9.543878,
+    "lon": -37.57948,
+    "endereco": "Sítio União, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 52.4,
+      "duracao_min": 60
+    }
+  },
+  {
+    "id": "sao-miguel",
+    "nome": "U.M.E. São Miguel",
+    "nomeCompleto": "Unidade Municipal de Ensino São Miguel",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 5,
+        "alunos": 92,
+        "tecnicos": [
+          "Kristhofee",
+          "Tharcísio"
+        ]
+      }
+    },
+    "lat": -9.660187,
+    "lon": -37.594406,
+    "endereco": "Sítio Garrincha, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 32.7,
+      "duracao_min": 52
+    }
+  },
+  {
+    "id": "sitio-joao-leite",
+    "nome": "U.M.E. Sítio João Leite",
+    "nomeCompleto": "Unidade Municipal de Ensino Sítio João Leite",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 4,
+        "alunos": 53,
+        "tecnicos": [
+          "João",
+          "Guilherme"
+        ]
+      },
+      "Tarde": {
+        "turmas": 5,
+        "alunos": 138,
+        "tecnicos": [
+          "João",
+          "Guilherme"
+        ]
+      }
+    },
+    "lat": null,
+    "lon": null,
+    "endereco": "Sítio João Leite, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "a confirmar",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "observacao": "Endereço confirmado em 2 sites; coordenada única não incorporada.",
+    "rota": null
+  },
+  {
+    "id": "julio-damasceno-ribeiro",
+    "nome": "U.M.E. Júlio Damasceno Ribeiro",
+    "nomeCompleto": "Unidade Municipal de Ensino Júlio Damasceno Ribeiro",
+    "dia": "09/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 2,
+        "alunos": 21,
+        "tecnicos": [
+          "Brenda"
+        ]
+      },
+      "Tarde": {
+        "turmas": 3,
+        "alunos": 37,
+        "tecnicos": [
+          "Brenda"
+        ]
+      }
+    },
+    "lat": -9.6467044,
+    "lon": -37.4538755,
+    "endereco": "Sítio Xexeu, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io",
+      "Google Maps"
+    ],
+    "rota": {
+      "distancia_km": 15,
+      "duracao_min": 20
+    }
+  },
+  {
+    "id": "prof-maria-celeste-m-de-andrade",
+    "nome": "U.M.E. Prof.ª Maria Celeste M. de Andrade",
+    "nomeCompleto": "Unidade Municipal de Ensino Prof.ª Maria Celeste M. de Andrade",
+    "dia": "10/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 3,
+        "alunos": 31,
+        "tecnicos": [
+          "Kamila",
+          "Tharcísio"
+        ]
+      }
+    },
+    "lat": -9.709576,
+    "lon": -37.328888,
+    "endereco": "Povoado Poço do Sal, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 23.3,
+      "duracao_min": 30
+    }
+  },
+  {
+    "id": "cap-manoel-rego",
+    "nome": "U.M.E. Cap. Manoel Rego",
+    "nomeCompleto": "Unidade Municipal de Ensino Cap. Manoel Rego",
+    "dia": "10/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 5,
+        "alunos": 100,
+        "tecnicos": [
+          "Alicia",
+          "Joabes",
+          "João"
+        ]
+      },
+      "Tarde": {
+        "turmas": 5,
+        "alunos": 109,
+        "tecnicos": [
+          "Alicia",
+          "Joabes",
+          "João"
+        ]
+      }
+    },
+    "lat": -9.651189,
+    "lon": -37.363731,
+    "endereco": "Povoado Impoeiras de Baixo, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 15.7,
+      "duracao_min": 16
+    }
+  },
+  {
+    "id": "prof-maria-tavares-pinto",
+    "nome": "U.M.E. Prof.ª Maria Tavares Pinto",
+    "nomeCompleto": "Unidade Municipal de Ensino Prof.ª Maria Tavares Pinto",
+    "dia": "10/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 13,
+        "alunos": 408,
+        "tecnicos": [
+          "Jordan",
+          "Emelly",
+          "Otávio",
+          "Kristhofee",
+          "Joyce",
+          "Marcone",
+          "Brenda"
+        ]
+      },
+      "Tarde": {
+        "turmas": 6,
+        "alunos": 152,
+        "tecnicos": [
+          "Jordan",
+          "Emelly",
+          "Otávio",
+          "Kristhofee",
+          "Joyce",
+          "Marcone",
+          "Brenda"
+        ]
+      }
+    },
+    "lat": -9.748742,
+    "lon": -37.43265,
+    "endereco": "Rua Cônego Jasson Souto, 104, Centro, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 1.8,
+      "duracao_min": 3
+    }
+  },
+  {
+    "id": "ronalco-dos-anjos",
+    "nome": "U.M.E. Ronalco dos Anjos",
+    "nomeCompleto": "Unidade Municipal de Ensino Ronalco dos Anjos",
+    "dia": "11/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 3,
+        "alunos": 57,
+        "tecnicos": [
+          "Kamila",
+          "João",
+          "Joabes"
+        ]
+      },
+      "Tarde": {
+        "turmas": 4,
+        "alunos": 92,
+        "tecnicos": [
+          "Kamila",
+          "João",
+          "Joabes"
+        ]
+      }
+    },
+    "lat": -9.747763,
+    "lon": -37.447884,
+    "endereco": "Rua Maestro Nozinho, Cohab, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "Google Maps",
+      "BuscaEscola",
+      "Cidades.io"
+    ],
+    "rota": {
+      "distancia_km": 0.3,
+      "duracao_min": 1
+    }
+  },
+  {
+    "id": "senador-rui-palmeira",
+    "nome": "U.M.E. Senador Rui Palmeira",
+    "nomeCompleto": "Unidade Municipal de Ensino Senador Rui Palmeira",
+    "dia": "11/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 12,
+        "alunos": 308,
+        "tecnicos": [
+          "Jordan",
+          "Kristhofee",
+          "Otávio",
+          "Joyce",
+          "Brenda"
+        ]
+      },
+      "Tarde": {
+        "turmas": 12,
+        "alunos": 274,
+        "tecnicos": [
+          "Jordan",
+          "Kristhofee",
+          "Otávio",
+          "Joyce",
+          "Brenda"
+        ]
+      }
+    },
+    "lat": -9.74999,
+    "lon": -37.438284,
+    "endereco": "Av. Ferreira de Novais, s/n, Centro, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io",
+      "Google Maps"
+    ],
+    "rota": {
+      "distancia_km": 1.1,
+      "duracao_min": 2
+    }
+  },
+  {
+    "id": "prof-manoel-alves",
+    "nome": "U.M.E. Prof. Manoel Alves",
+    "nomeCompleto": "Unidade Municipal de Ensino Prof. Manoel Alves",
+    "dia": "11/12",
+    "turnos": {
+      "Manhã": {
+        "turmas": 5,
+        "alunos": 31,
+        "tecnicos": [
+          "Kamila",
+          "Marcone"
+        ]
+      }
+    },
+    "lat": -9.73689,
+    "lon": -37.52591,
+    "endereco": "Povoado Ilha do Ferro, Zona Rural, Pão de Açúcar/AL, 57400-000",
+    "status": "confirmado",
+    "fontes": [
+      "BuscaEscola",
+      "Cidades.io",
+      "OSM"
+    ],
+    "rota": {
+      "distancia_km": 14.1,
+      "duracao_min": 34
+    }
+  }
+]

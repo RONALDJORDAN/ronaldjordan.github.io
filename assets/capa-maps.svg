@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="cover-maps-title cover-maps-desc">
+  <title id="cover-maps-title">Mapa Escolar — InnovEdu</title>
+  <desc id="cover-maps-desc">Capa do Mapa Escolar da InnovEdu: mapa interativo de Alagoas com municípios, escolas, aplicações, logística e dashboard.</desc>
+  <defs>
+    <linearGradient id="bg-maps" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B25D6" />
+      <stop offset="55%" stop-color="#6428D4" />
+      <stop offset="100%" stop-color="#4C1BAE" />
+    </linearGradient>
+    <linearGradient id="accent-maps" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A755F7" />
+      <stop offset="100%" stop-color="#FF3B9E" />
+    </linearGradient>
+    <radialGradient id="glow-maps" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#FF3B9E" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FF3B9E" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-maps" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg-maps)" />
+  <rect width="1200" height="750" fill="url(#glow-maps)" />
+  <rect width="1200" height="750" fill="url(#grid-maps)" />
+  <rect x="72" y="72" width="160" height="6" rx="3" fill="url(#accent-maps)" />
+  <g font-family="Poppins, Inter, Segoe UI, Arial, sans-serif">
+    <text x="72" y="132" fill="#FFC2D6" font-size="22" font-weight="700" letter-spacing="2">InnovEdu · SOLUÇÕES EDUCATIVAS</text>
+    <text x="72" y="220" fill="#FFFFFF" font-size="72" font-weight="800">Mapa</text>
+    <text x="72" y="300" fill="#FFFFFF" font-size="72" font-weight="800">Escolar</text>
+    <text x="72" y="380" fill="#FFD1DC" font-size="72" font-weight="800">Alagoas · PDA</text>
+    <rect x="72" y="418" width="520" height="2" fill="#FFFFFF" fill-opacity="0.12" />
+    <text x="72" y="468" fill="#F3EBFF" font-size="28" font-weight="500">Municípios · Escolas · Logística</text>
+    <text x="72" y="512" fill="#D9C9F0" font-size="24" font-weight="500">Setor Operacional · InnovEdu</text>
+    <g transform="translate(72,556)">
+      <rect width="210" height="36" rx="18" fill="#A755F7" fill-opacity="0.25" stroke="#A755F7" stroke-opacity="0.6" />
+      <text x="105" y="24" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="600">Leaflet · Interativo</text>
+      <rect x="226" width="180" height="36" rx="18" fill="#FF3B9E" fill-opacity="0.18" stroke="#FF3B9E" stroke-opacity="0.5" />
+      <text x="316" y="24" text-anchor="middle" fill="#FFD1DC" font-size="16" font-weight="600">Rede escolar</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M820 560 C900 460 980 520 1040 420" stroke-dasharray="2 14" />
+  </g>
+  <g font-family="Poppins, Inter, Segoe UI, Arial, sans-serif" font-weight="700">
+    <circle cx="820" cy="560" r="17" fill="#A755F7" stroke="#FFFFFF" stroke-width="4" />
+    <text x="820" y="566" text-anchor="middle" fill="#FFFFFF" font-size="16">M</text>
+    <circle cx="1040" cy="420" r="17" fill="#FF3B9E" stroke="#FFFFFF" stroke-width="4" />
+    <text x="1040" y="426" text-anchor="middle" fill="#FFFFFF" font-size="16">E</text>
+  </g>
+  <text x="1128" y="710" text-anchor="end" fill="#B9A8D9" font-size="16" font-family="Inter, Segoe UI, Arial, sans-serif">mapa-escolar</text>
+</svg>

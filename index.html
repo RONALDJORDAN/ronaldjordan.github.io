@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#6B25D6">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,15 +18,16 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="InnovEdu — Central de Recursos Operacionais (CRO)">
   <meta property="og:description" content="Acesso centralizado aos materiais de treinamento e planejamento do Setor Operacional InnovEdu. Criadores: Jordan Ronald, Alicia Fernanda e Kristhofee Felipe.">
-  <meta property="og:image" content="assets/logo.PNG">
-  <meta property="og:url" content="https://ronaldjordan.github.io/ronaldjordan.github.io/">
+  <meta property="og:image" content="https://ronaldjordan.github.io/assets/logo.PNG">
+  <meta property="og:url" content="https://ronaldjordan.github.io/">
   <meta property="og:site_name" content="InnovEdu">
+  <link rel="canonical" href="https://ronaldjordan.github.io/">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="InnovEdu — Central de Recursos Operacionais (CRO)">
   <meta name="twitter:description" content="Acesso centralizado aos materiais de treinamento e planejamento do Setor Operacional InnovEdu. Criadores: Jordan Ronald, Alicia Fernanda e Kristhofee Felipe.">
-  <meta name="twitter:image" content="assets/logo.PNG">
+  <meta name="twitter:image" content="https://ronaldjordan.github.io/assets/logo.PNG">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -34,14 +35,14 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "InnovEdu — Central de Recursos Operacionais",
-    "url": "https://ronaldjordan.github.io/ronaldjordan.github.io/",
+    "url": "https://ronaldjordan.github.io/",
     "description": "Central de Recursos Operacionais do Setor Operacional: Treinamento Interno e Planejamento Trimestral. Criadores: Jordan Ronald, Alicia Fernanda e Kristhofee Felipe.",
     "publisher": {
       "@type": "Organization",
       "name": "InnovEdu",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://ronaldjordan.github.io/ronaldjordan.github.io/assets/logo.PNG"
+        "url": "https://ronaldjordan.github.io/assets/logo.PNG"
       }
     },
     "author": [
@@ -53,7 +54,7 @@
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://ronaldjordan.github.io/ronaldjordan.github.io/?q={search_term_string}"
+        "urlTemplate": "https://ronaldjordan.github.io/?q={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     }
@@ -519,7 +520,7 @@
       opacity: 0;
     }
 
-    .resource-cover svg {
+    .resource-cover img {
       width: 100%;
       height: 100%;
       display: block;
@@ -527,7 +528,7 @@
       transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .resource-card:hover .resource-cover svg {
+    .resource-card:hover .resource-cover img {
       transform: scale(1.02);
     }
 
@@ -562,6 +563,14 @@
       color: var(--brand-light);
       font-weight: 500;
       margin-top: 0.375rem;
+    }
+
+    .resource-created {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--fg-muted);
+      font-weight: 400;
+      margin-top: 0.25rem;
     }
 
     /* Footer */
@@ -652,6 +661,7 @@
     @media (max-width: 768px) {
       .site-header {
         padding: 0.5rem 0.75rem;
+        padding-top: calc(0.5rem + env(safe-area-inset-top, 0px));
       }
 
       .header-inner {
@@ -761,7 +771,7 @@
       }
 
       .books-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
       }
 
@@ -786,7 +796,11 @@
       }
 
       .footer-nav-item {
-        font-size: 0.75rem;
+        font-size: 0.8125rem;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0.5rem 0.75rem;
       }
 
       .footer-text {
@@ -795,12 +809,47 @@
     }
 
     @media (max-width: 480px) {
+      .hero {
+        padding: 1.25rem 0.25rem 0.75rem;
+      }
+
+      .hero-eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 0.08em;
+      }
+
+      .hero-eyebrow::before {
+        width: 24px;
+      }
+
       .hero-title {
         font-size: 1.5rem;
       }
 
       .section-title {
         font-size: 1.125rem;
+      }
+
+      .section-count {
+        font-size: 0.75rem;
+      }
+
+      .books-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .site-footer {
+        padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+      }
+    }
+
+    @media (hover: none) {
+      .resource-card:hover {
+        transform: none;
+      }
+
+      .resource-card:hover .resource-cover img {
+        transform: none;
       }
     }
   </style>
@@ -827,6 +876,8 @@
         <a href="#recursos" class="header-nav-item header-nav-item--active">Recursos</a>
         <a href="Setor Operacional - Treinamento - 2026-12-02/index.html" target="_blank" rel="noopener noreferrer" class="header-nav-item">Treinamento</a>
         <a href="Setor Operacional - POP - Apresentação - 2026-11-09/index.html" target="_blank" rel="noopener noreferrer" class="header-nav-item">Planejamento</a>
+        <a href="Setor Operacional - Logistica/index.html" target="_blank" rel="noopener noreferrer" class="header-nav-item">Logística</a>
+        <a href="maps/dist/index.html" target="_blank" rel="noopener noreferrer" class="header-nav-item">Mapa Escolar</a>
         <a href="Setor Operacional - POP - Documento - 2026-12-03/index.html" target="_blank" rel="noopener noreferrer" class="header-nav-item">Processos</a>
       </nav>
     </div>
@@ -840,35 +891,37 @@
         "livro" reúne slides, diretrizes e referências para a operação em campo.</p>
     </section>
 
-    <section class="books-section" aria-labelledby="books-title">
+    <section class="books-section" id="recursos" aria-labelledby="books-title">
       <header class="section-head">
         <h2 id="books-title" class="section-title">Recursos Disponíveis</h2>
-        <span class="section-count">3 recursos publicados</span>
+        <span class="section-count">5 recursos publicados</span>
       </header>
 
       <div class="books-grid" role="list">
-        <!-- Livro 1: Treinamento -->
+        <!-- Livro 1: Mapa Escolar (App maps) -->
         <article class="resource-card" role="listitem">
-          <a href="Setor Operacional - Treinamento - 2026-12-02/index.html" class="resource-link"
-            aria-label="Abrir Treinamento Interno - Setor Operacional" target="_blank" rel="noopener noreferrer">
-            <div class="resource-cover" aria-hidden="true" data-cover-src="assets/capa-treinamento.svg"></div>
+          <a href="maps/dist/index.html" class="resource-link"
+            aria-label="Abrir Mapa Escolar - Alagoas, municípios, escolas e logística" target="_blank" rel="noopener noreferrer">
+            <div class="resource-cover" aria-hidden="true"><img src="assets/capa-maps.svg" alt="" loading="lazy" decoding="async" width="1200" height="750"></div>
             <div class="resource-info">
-              <h3 class="resource-title">Rumo à Pão de Açúcar</h3>
-              <time class="resource-date" datetime="2026-12-02">Dezembro 2026</time>
-              <p class="resource-author">Equipe Setor Operacional</p>
+              <h3 class="resource-title">Mapa Escolar</h3>
+              <time class="resource-date" datetime="2026-12-07">Dezembro 2026</time>
+              <p class="resource-author">Setor Operacional InnovEdu</p>
+              <span class="resource-created">Criado: 07/12/2026</span>
             </div>
           </a>
         </article>
 
-        <!-- Livro 2: Planejamento Trimestral -->
+        <!-- Livro 2: Logística Operacional -->
         <article class="resource-card" role="listitem">
-          <a href="Setor Operacional - POP - Apresentação - 2026-11-09/index.html" class="resource-link"
-            aria-label="Abrir Planejamento Trimestral - Nov 2026 a Jan 2027" target="_blank" rel="noopener noreferrer">
-            <div class="resource-cover" aria-hidden="true" data-cover-src="assets/capa-planejamento.svg"></div>
+          <a href="Setor Operacional - Logistica/index.html" class="resource-link"
+            aria-label="Abrir Logística Operacional - 4 dias de operação" target="_blank" rel="noopener noreferrer">
+            <div class="resource-cover" aria-hidden="true"><img src="assets/capa-logistica.svg" alt="" loading="lazy" decoding="async" width="1200" height="750"></div>
             <div class="resource-info">
-              <h3 class="resource-title">Planejamento Trimestral</h3>
-              <time class="resource-date" datetime="2026-11-09">Novembro 2026</time>
+              <h3 class="resource-title">Logística Operacional</h3>
+              <time class="resource-date" datetime="2026-12-07">Dezembro 2026</time>
               <p class="resource-author">Setor Operacional InnovEdu</p>
+              <span class="resource-created">Criado: 07/12/2026</span>
             </div>
           </a>
         </article>
@@ -877,11 +930,40 @@
         <article class="resource-card" role="listitem">
           <a href="Setor Operacional - POP - Documento - 2026-12-03/index.html" class="resource-link"
             aria-label="Abrir POP - Procedimentos Operacionais Padrão" target="_blank" rel="noopener noreferrer">
-            <div class="resource-cover" aria-hidden="true" data-cover-src="assets/capa-pop.svg"></div>
+            <div class="resource-cover" aria-hidden="true"><img src="assets/capa-pop.svg" alt="" loading="lazy" decoding="async" width="1200" height="750"></div>
             <div class="resource-info">
               <h3 class="resource-title">Processos Operacionais</h3>
               <time class="resource-date" datetime="2026-12-03">Dezembro 2026</time>
               <p class="resource-author">Kristhofee Felipe Ferreira da Silva</p>
+              <span class="resource-created">Criado: 03/12/2026</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Livro 4: Treinamento -->
+        <article class="resource-card" role="listitem">
+          <a href="Setor Operacional - Treinamento - 2026-12-02/index.html" class="resource-link"
+            aria-label="Abrir Treinamento Interno - Setor Operacional" target="_blank" rel="noopener noreferrer">
+            <div class="resource-cover" aria-hidden="true"><img src="assets/capa-treinamento.svg" alt="" loading="lazy" decoding="async" width="1200" height="750"></div>
+            <div class="resource-info">
+              <h3 class="resource-title">Rumo à Pão de Açúcar</h3>
+              <time class="resource-date" datetime="2026-12-02">Dezembro 2026</time>
+              <p class="resource-author">Equipe Setor Operacional</p>
+              <span class="resource-created">Criado: 02/12/2026</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Livro 5: Planejamento Trimestral -->
+        <article class="resource-card" role="listitem">
+          <a href="Setor Operacional - POP - Apresentação - 2026-11-09/index.html" class="resource-link"
+            aria-label="Abrir Planejamento Trimestral - Nov 2026 a Jan 2027" target="_blank" rel="noopener noreferrer">
+            <div class="resource-cover" aria-hidden="true"><img src="assets/capa-planejamento.svg" alt="" loading="lazy" decoding="async" width="1200" height="750"></div>
+            <div class="resource-info">
+              <h3 class="resource-title">Planejamento Trimestral</h3>
+              <time class="resource-date" datetime="2026-11-09">Novembro 2026</time>
+              <p class="resource-author">Setor Operacional InnovEdu</p>
+              <span class="resource-created">Criado: 09/11/2026</span>
             </div>
           </a>
         </article>
@@ -900,6 +982,8 @@
         <span class="footer-divider" aria-hidden="true">|</span>
         <a href="Setor Operacional - Treinamento - 2026-12-02/index.html" target="_blank" rel="noopener noreferrer" class="footer-nav-item">Treinamento</a>
         <a href="Setor Operacional - POP - Apresentação - 2026-11-09/index.html" target="_blank" rel="noopener noreferrer" class="footer-nav-item">Planejamento</a>
+        <a href="Setor Operacional - Logistica/index.html" target="_blank" rel="noopener noreferrer" class="footer-nav-item">Logística</a>
+        <a href="maps/dist/index.html" target="_blank" rel="noopener noreferrer" class="footer-nav-item">Mapa Escolar</a>
         <a href="Setor Operacional - POP - Documento - 2026-12-03/index.html" target="_blank" rel="noopener noreferrer" class="footer-nav-item">Processos</a>
       </nav>
       <p class="footer-text">Setor Operacional · InnovEdu Soluções Educativas · Dezembro 2026</p>
@@ -957,44 +1041,6 @@
         }
       });
     }
-
-    // Add keyboard navigation for resource cards
-    document.querySelectorAll('.resource-card').forEach(card => {
-      card.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          const link = card.querySelector('a[href]');
-          if (link) link.click();
-        }
-      });
-    });
-
-    // Lazy load cover SVGs
-    const coverObserver = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const cover = entry.target;
-          const src = cover.dataset.coverSrc;
-          if (src && !cover.dataset.loaded) {
-            fetch(src)
-              .then(r => r.text())
-              .then(html => {
-                cover.innerHTML = html;
-                cover.dataset.loaded = 'true';
-                cover.classList.add('loaded');
-              })
-              .catch(() => {
-                cover.style.background = 'linear-gradient(135deg, var(--bg-elevated), var(--bg-card))';
-              });
-            obs.unobserve(cover);
-          }
-        }
-      });
-    }, { rootMargin: '100px' });
-
-    document.querySelectorAll('.resource-cover[data-cover-src]').forEach(cover => {
-      coverObserver.observe(cover);
-    });
 
     // Respect prefers-reduced-motion
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');

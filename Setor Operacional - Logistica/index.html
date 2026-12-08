@@ -1,0 +1,1332 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6B25D6">
+
+  <title>Logística Operacional — Pão de Açúcar/AL · InnovEdu</title>
+  <meta name="description"
+    content="Logística Operacional InnovEdu — Frota, motoristas, cronograma semanal e alocação de escolas e responsáveis em Pão de Açúcar/AL.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/webslides.css">
+  <link rel="stylesheet" href="assets/css/deck.css">
+</head>
+
+<body class="is-cover">
+
+  <!-- ================================================================
+       SPRITE DE ÍCONES
+       ================================================================ -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16M14 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24">
+      <path d="m15 18-6-6 6-6" />
+    </symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24">
+      <path d="m9 18 6-6-6-6" />
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1.5" />
+      <rect x="14" y="3" width="7" height="7" rx="1.5" />
+      <rect x="3" y="14" width="7" height="7" rx="1.5" />
+      <rect x="14" y="14" width="7" height="7" rx="1.5" />
+    </symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24">
+      <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M21 16v5h-5" />
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M16 3v4M8 3v4M3 11h18" />
+    </symbol>
+    <symbol id="i-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24">
+      <path d="M4 20V11M10 20V4M16 20v-6M22 20H2" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="m8 12 2.5 2.5L16 9" />
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24">
+      <path d="M12 3 2.5 20h19L12 3Z" />
+      <path d="M12 9v5M12 17h.01" />
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3" />
+      <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+      <path d="M16 5.5a3 3 0 0 1 0 5.8M18 20c0-2.6-1.2-4.9-3-6.3" />
+    </symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24">
+      <path d="M3 6h11v10H3z" />
+      <path d="M14 9h4l3 3v4h-7" />
+      <circle cx="7" cy="18" r="2" />
+      <circle cx="18" cy="18" r="2" />
+    </symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24">
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path d="M12 18h.01" />
+    </symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24">
+      <path d="M6 9V3h12v6" />
+      <rect x="3" y="9" width="18" height="8" rx="2" />
+      <path d="M6 17h12v4H6z" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />
+      <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24">
+      <path d="M5 21V4M5 4h11l-1.5 3L16 10H5" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+      <path d="m3 13 9 5 9-5" />
+      <path d="m3 17 9 5 9-5" />
+    </symbol>
+    <symbol id="i-map" viewBox="0 0 24 24">
+      <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24">
+      <rect x="5" y="4" width="14" height="17" rx="2" />
+      <path d="M9 4V2h6v2M9 9h6M9 13h6M9 17h4" />
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M21 12a9 9 0 1 1-3-6.7" />
+      <path d="M21 4v5h-5" />
+    </symbol>
+    <symbol id="i-package" viewBox="0 0 24 24">
+      <path d="m12 3 9 5v8l-9 5-9-5V8l9-5Z" />
+      <path d="m3 8 9 5 9-5M12 13v8" />
+    </symbol>
+    <symbol id="i-school" viewBox="0 0 24 24">
+      <path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 11h.01M15 11h.01" />
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 24 24">
+      <path d="M6 3h8l4 4v14H6z" />
+      <path d="M14 3v5h5M9 12h6M9 16h6" />
+    </symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24">
+      <rect x="3" y="7" width="18" height="13" rx="2" />
+      <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18" />
+    </symbol>
+  </svg>
+
+  <!-- ================================================================
+       CHROME FIXO · CABEÇALHO
+       ================================================================ -->
+  <div class="deck-header" aria-hidden="true">
+    <div class="deck-brand">
+      <span class="deck-brand-mark">InnovEdu</span>
+      <span class="deck-brand-sep"></span>
+      <span class="deck-brand-text">Logística Operacional</span>
+    </div>
+    <span class="deck-period">Pão de Açúcar/AL · 07 a 11/12</span>
+  </div>
+
+  <main role="main">
+    <article id="webslides">
+
+      <!-- ============================================================
+           SLIDE 01 · CAPA
+           ============================================================ -->
+      <section class="slide slide--cover slide--dark" data-theme="dark" data-title="Capa" data-section="Abertura">
+        <span class="cover-glow" aria-hidden="true"></span>
+        <span class="cover-grid" aria-hidden="true"></span>
+        <span class="cover-watermark" aria-hidden="true">LOG</span>
+
+        <div class="wrap cover-wrap">
+          <div class="cover-top">
+            <div class="cover-brand">
+              <span class="cover-brand-mark">InnovEdu</span>
+              <span class="cover-brand-sub">Soluções Educativas</span>
+            </div>
+            <span class="cover-year">Setor Operacional · Pão de Açúcar/AL</span>
+          </div>
+
+          <div class="cover-main">
+            <p class="cover-eyebrow">Planejamento de campo · Provas por Tablet</p>
+            <h1>Logística<br><span class="grad-text">Operacional</span></h1>
+            <p class="cover-period">
+              Segunda, Quarta, Quinta e Sexta <span class="sep">·</span> 07/12 a 11/12/2026
+            </p>
+            <p class="cover-desc">
+              Veículos, motoristas, escolas atendidas e responsáveis por dia e turno<br>
+              Base: Pousada Belvedere — Pão de Açúcar/AL
+            </p>
+            <button class="btn btn--brand cover-cta" type="button" onclick="window.ws && window.ws.goNext()">
+              Explorar a logística
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg>
+            </button>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-meta">
+              <div><strong>Frota ativa</strong>5 veículos · 14 colaboradores</div>
+              <div><strong>Atualização</strong>Anotações de campo · Dez/2026</div>
+            </div>
+            <div class="cover-hint">
+              <kbd>←</kbd><kbd>→</kbd> navegar
+              <span class="hint-sep"></span>
+              <kbd>F</kbd> tela cheia
+              <span class="hint-sep"></span>
+              <kbd>I</kbd> índice
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 02 · VISÃO GERAL DA SEMANA
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Visão Geral da Semana" data-section="Planejamento">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">02 · Visão Geral</p>
+                <h2>Dias da Semana — Operação Pão de Açúcar/AL</h2>
+                <p class="lead">Terça-feira de deslocamento e, de Quarta a Sexta, aplicações em campo em
+                  Pão de Açúcar/AL, com frota e equipes distribuídas por escola e turno.</p>
+              </div>
+              <span class="pill pill--brand">08/12 a 11/12</span>
+            </div>
+          </div>
+
+          <div class="summary-grid">
+            <article class="summary-item">
+              <span class="summary-num">01</span>
+              <div>
+                <h3>Terça-feira · 08/12</h3>
+                <p>Viagem para <strong>Maceió</strong> para a inauguração do prédio e, após isso, ida para
+                  <strong>Pão de Açúcar/AL (PDA)</strong>.</p>
+              </div>
+            </article>
+
+            <article class="summary-item">
+              <span class="summary-num">02</span>
+              <div>
+                <h3>Quarta-feira · 09/12</h3>
+                <p>Aplicações em Pão de Açúcar/AL: 7 escolas no dia (manhã e tarde, exceto São Miguel apenas pela
+                  manhã). 14 colaboradores em campo.</p>
+              </div>
+            </article>
+
+            <article class="summary-item">
+              <span class="summary-num">03</span>
+              <div>
+                <h3>Quinta-feira · 10/12</h3>
+                <p>Aplicações em Pão de Açúcar/AL: 4 escolas pela manhã e 3 à tarde, com remanejamento vespertino
+                  entre escolas conforme setas das anotações.</p>
+              </div>
+            </article>
+
+            <article class="summary-item">
+              <span class="summary-num">04</span>
+              <div>
+                <h3>Sexta-feira · 11/12</h3>
+                <p>Aplicações em Pão de Açúcar/AL: 6 escolas pela manhã e 3 à tarde, com reforço concentrado à tarde
+                  para fechamento do cronograma.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 03 · VEÍCULOS & MOTORISTAS (ANOTAÇÕES)
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Veículos & Motoristas" data-section="Frota">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">03 · Frota &amp; Motoristas (Anotações)</p>
+                <h2>Veículos e Responsáveis pela Condução</h2>
+                <p class="lead">Transcrição fiel da escala de veículos e deslocamento da equipe a partir da base.</p>
+              </div>
+              <span class="pill pill--brand">5 Veículos · 2 Polos</span>
+            </div>
+          </div>
+
+          <div class="fleet-grid">
+            <article class="fleet-card">
+              <div class="fleet-card__head">
+                <span class="icon-box icon-box--brand fleet-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+                </span>
+                <div class="fleet-card__title">
+                  <h3>Van</h3>
+                  <span class="fleet-card__tag">Transporte &amp; Kits</span>
+                </div>
+              </div>
+              <dl class="fleet-card__meta">
+                <div class="fleet-card__row">
+                  <dt>Motorista</dt>
+                  <dd><strong>Joabes</strong></dd>
+                </div>
+                <div class="fleet-card__row">
+                  <dt>Equipe</dt>
+                  <dd>Nenhuma</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="fleet-card">
+              <div class="fleet-card__head">
+                <span class="icon-box icon-box--lilac fleet-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+                </span>
+                <div class="fleet-card__title">
+                  <h3>Polo 003</h3>
+                  <span class="fleet-card__tag fleet-card__tag--lilac">Coordenação &amp; Equipe</span>
+                </div>
+              </div>
+              <dl class="fleet-card__meta">
+                <div class="fleet-card__row">
+                  <dt>Motorista</dt>
+                  <dd><strong>Jordan</strong></dd>
+                </div>
+                <div class="fleet-card__row">
+                  <dt>Equipe</dt>
+                  <dd>Emelly, Joyce e Brenda</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="fleet-card">
+              <div class="fleet-card__head">
+                <span class="icon-box icon-box--lilac fleet-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+                </span>
+                <div class="fleet-card__title">
+                  <h3>Polo 004</h3>
+                  <span class="fleet-card__tag fleet-card__tag--lilac">Coordenação &amp; Equipe</span>
+                </div>
+              </div>
+              <dl class="fleet-card__meta">
+                <div class="fleet-card__row">
+                  <dt>Motorista</dt>
+                  <dd><strong>Marcone</strong></dd>
+                </div>
+                <div class="fleet-card__row">
+                  <dt>Equipe</dt>
+                  <dd>Kristhofee, Otávio e João</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="fleet-card">
+              <div class="fleet-card__head">
+                <span class="icon-box icon-box--teal fleet-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+                </span>
+                <div class="fleet-card__title">
+                  <h3>Strada Branca</h3>
+                  <span class="fleet-card__tag fleet-card__tag--teal">Utilitário 01</span>
+                </div>
+              </div>
+              <dl class="fleet-card__meta">
+                <div class="fleet-card__row">
+                  <dt>Motorista</dt>
+                  <dd><strong>Anderson</strong></dd>
+                </div>
+                <div class="fleet-card__row">
+                  <dt>Equipe</dt>
+                  <dd>Nenhuma</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="fleet-card">
+              <div class="fleet-card__head">
+                <span class="icon-box icon-box--amber fleet-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+                </span>
+                <div class="fleet-card__title">
+                  <h3>Strada Vermelha</h3>
+                  <span class="fleet-card__tag fleet-card__tag--amber">Utilitário 02</span>
+                </div>
+              </div>
+              <dl class="fleet-card__meta">
+                <div class="fleet-card__row">
+                  <dt>Motorista</dt>
+                  <dd><strong>Tharcísio</strong></dd>
+                </div>
+                <div class="fleet-card__row">
+                  <dt>Equipe</dt>
+                  <dd>Alicia</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="fleet-card">
+              <div class="fleet-card__head">
+                <span class="icon-box icon-box--magenta fleet-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+                </span>
+                <div class="fleet-card__title">
+                  <h3>Kangoo</h3>
+                  <span class="fleet-card__tag fleet-card__tag--magenta">Furgão de Apoio</span>
+                </div>
+              </div>
+              <dl class="fleet-card__meta">
+                <div class="fleet-card__row">
+                  <dt>Motorista</dt>
+                  <dd><strong>Guilherme</strong></dd>
+                </div>
+                <div class="fleet-card__row">
+                  <dt>Equipe</dt>
+                  <dd>Kamila</dd>
+                </div>
+              </dl>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 04 · RESUMO DA FROTA
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Resumo da Frota" data-section="Frota">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">04 · Resumo da Frota</p>
+                <h2>Resumo da Frota</h2>
+                <p class="lead">Síntese dos polos, motoristas e rotina de saída a partir da base.</p>
+              </div>
+              <span class="pill pill--brand">Base Belvedere</span>
+            </div>
+          </div>
+
+          <div class="cols-3">
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--lilac pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+              </span>
+              <h3>Polos</h3>
+              <p><strong>Polo 003 — Jordan</strong><br><strong>Polo 004 — Marcone</strong></p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--brand pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+              </span>
+              <h3>Motoristas</h3>
+              <p>Joabes · Tharcísio · Jordan · Marcone · Guilherme · Anderson</p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--teal pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+              </span>
+              <h3>Saída da Base</h3>
+              <p>60 min antes da aplicação, após conferência de maletas e cargas.</p>
+            </article>
+          </div>
+
+          <div class="log-note-foot">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-map"></use>
+            </svg>
+            <div>
+              <strong>Equipes por veículo:</strong> Van/Joabes (Nenhuma) · Strada Vermelha/Tharcísio (Alicia) ·
+              Polo 003/Jordan (Emelly, Joyce e Brenda) · Polo 004/Marcone (Kristhofee, Otávio e João) ·
+              Kangoo/Guilherme (Kamila) · Strada Branca/Anderson (Nenhuma).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 05 · ROTA VEÍCULO 004 · TERÇA-FEIRA 08/12
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Terça-feira · 08/12 — Veículo 004" data-section="Rota Especial">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">05 · Rota Especial · Terça-feira</p>
+                <h2>Terça-feira, 08/12 — Veículo 004 em Rota</h2>
+                <p class="lead">Sem aplicação escolar: a terça-feira é dedicada ao deslocamento e à busca dos
+                  equipamentos para configuração no município.</p>
+              </div>
+              <span class="pill pill--brand">Terça · 08/12 · 08:00</span>
+            </div>
+          </div>
+
+          <div class="cols-2">
+            <article class="card pillar-card pillar-card--highlight">
+              <span class="icon-box icon-box--brand pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+              </span>
+              <h3>Saída para Pão de Açúcar/AL · 08:00</h3>
+              <p><strong>Veículo 004 (Polo 004 — Marcone)</strong> sai na terça-feira às <strong>08:00</strong> para
+                buscar os equipamentos destinados à configuração no município.</p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--magenta pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-tablet"></use></svg>
+              </span>
+              <h3>Carga · 170 tablets</h3>
+              <p><strong>170 tablets Multilaser de 7 polegadas</strong> para conferência na retirada e configuração
+                no município.</p>
+            </article>
+          </div>
+
+          <div class="log-note-foot">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-users"></use>
+            </svg>
+            <div>
+              <strong>Equipe da rota:</strong> Marcone (condutor do Polo 004), Kristhofee, Otávio e João. Conferir a
+              carga completa na retirada, antes da configuração.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 06 · SEGUNDA-FEIRA 07/12
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Segunda-feira · 07/12" data-section="Escala Diária">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">06 · Dia 01 · Abertura</p>
+                <h2>Segunda-feira, 07/12 — Escolas &amp; Responsáveis</h2>
+                <p class="lead">Distribuição das escolas e responsáveis pelos turnos da manhã e da tarde.</p>
+              </div>
+              <span class="pill pill--brand">Segunda · 07/12</span>
+            </div>
+          </div>
+
+          <div class="route-grid">
+            <article class="route-block route-block--manha">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Manhã
+                </span>
+                <span class="route-block__count">4 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Jaime de Altavilla</span></td>
+                      <td class="route-tech">Kristhofee, Tarcísio, Brenda</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Ana Tereza de Jesus</span></td>
+                      <td class="route-tech">Alícia, Otávio</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. José Tavares de Castro</span></td>
+                      <td class="route-tech">Joabes, João</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Monsenhor Lyra</span></td>
+                      <td class="route-tech">Jordan, Joyce, Guilherme</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="route-block route-block--tarde">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Tarde
+                </span>
+                <span class="route-block__count">2 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Lindauro Costa</span></td>
+                      <td class="route-tech">Kamila, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Ver. Antônio Machado Guimarães</span></td>
+                      <td class="route-tech">João, Alícia</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="log-note-foot">
+            <svg class="icon" aria-hidden="true"><use href="#i-flag"></use></svg>
+            <div>
+              <strong>Dia de abertura:</strong> alinhamento inicial da equipe na saída da Pousada Belvedere e validação
+              do fluxo de aplicação para os dias seguintes (Quarta, Quinta e Sexta).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 07 · QUARTA-FEIRA 09/12 (ANOTAÇÕES)
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Quarta-feira · 09/12" data-section="Escala Diária">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">07 · Dia 02 · Transcrição das Anotações</p>
+                <h2>Quarta-feira, 09/12 — Escolas &amp; Responsáveis</h2>
+                <p class="lead">7 escolas no dia, com manutenção das equipes nos dois turnos (exceto São Miguel).</p>
+              </div>
+              <span class="pill pill--brand">Quarta · 09/12</span>
+            </div>
+          </div>
+
+          <div class="route-grid">
+            <article class="route-block route-block--manha">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Manhã
+                </span>
+                <span class="route-block__count">7 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. José Gonçalves de Andrade</span>
+                        <span class="route-note-badge route-note-badge--warn">Atenção: diretor mandou vice-sec</span>
+                      </td>
+                      <td class="route-tech">Jordan, Otávio</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Campo Novo</span>
+                        <span class="route-note-badge">Conectada por seta ao Sítio João Leite</span>
+                      </td>
+                      <td class="route-tech">Guilherme, Joyce, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Ministro Augusto de Freitas Machado</span></td>
+                      <td class="route-tech">João, Anderson, Emelly</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Pedro Soares dos Prazeres</span>
+                        <span class="route-note-badge route-note-badge--warn">Atenção: escola longe</span>
+                      </td>
+                      <td class="route-tech">Joabes, Alícia</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. São Miguel</span>
+                        <span class="route-note-badge route-note-badge--pink">Não tem à tarde</span>
+                      </td>
+                      <td class="route-tech">Brenda, Tarcísio</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Sítio João Leite</span>
+                        <span class="route-note-badge">Equipe vinculada a Campo Novo</span>
+                      </td>
+                      <td class="route-tech">Guilherme, Joyce, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Júlio Damasceno Ribeiro</span></td>
+                      <td class="route-tech">Kamila, Marcone</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="route-block route-block--tarde">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Tarde
+                </span>
+                <span class="route-block__count">6 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="route-school">U.M.E. José Gonçalves de Andrade</span></td>
+                      <td class="route-tech">Jordan, Otávio</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Campo Novo</span></td>
+                      <td class="route-tech">Guilherme, Joyce, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Ministro Augusto de Freitas Machado</span></td>
+                      <td class="route-tech">João, Anderson, Emelly</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Pedro Soares dos Prazeres</span></td>
+                      <td class="route-tech">Joabes, Alícia</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Sítio João Leite</span></td>
+                      <td class="route-tech">Guilherme, Joyce, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Júlio Damasceno Ribeiro</span></td>
+                      <td class="route-tech">Kamila, Marcone</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="log-note-foot">
+            <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+            <div>
+              <strong>Observações da folha:</strong> São Miguel encerra no turno da manhã (Brenda e Tarcísio ficam livres
+              para apoio à tarde); no Sítio João Leite há aplicação normal à tarde.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 08 · QUINTA-FEIRA 10/12 (ANOTAÇÕES)
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Quinta-feira · 10/12" data-section="Escala Diária">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">08 · Dia 03 · Transcrição das Anotações</p>
+                <h2>Quinta-feira, 10/12 — Escolas &amp; Responsáveis</h2>
+                <p class="lead">Escala da manhã e remanejamentos indicados por setas para as escolas da tarde.</p>
+              </div>
+              <span class="pill pill--brand">Quinta · 10/12</span>
+            </div>
+          </div>
+
+          <div class="route-grid">
+            <article class="route-block route-block--manha">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Manhã
+                </span>
+                <span class="route-block__count">4 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Prof.ª Maria Celeste M. de Andrade</span>
+                        <span class="route-note-badge">Somente manhã</span>
+                      </td>
+                      <td class="route-tech">Tarcísio, Brenda</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Cap. Manoel Rego</span></td>
+                      <td class="route-tech">Joabes, Kristhofee, Anderson</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Monsenhor Lyra</span>
+                        <span class="route-note-badge">Somente manhã</span>
+                      </td>
+                      <td class="route-tech">Marcone, Alícia, João</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Prof.ª Maria Tavares Pinto</span></td>
+                      <td class="route-tech">Jordan, Kamila, Joyce, Guilherme, Otávio, Emelly</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="route-block route-block--tarde">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Tarde
+                </span>
+                <span class="route-block__count">3 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Cap. Manoel Rego</span>
+                        <span class="route-note-badge">Continuidade manhã → tarde</span>
+                      </td>
+                      <td class="route-tech">Joabes, Kristhofee, Anderson</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Prof.ª Maria Tavares Pinto</span>
+                        <span class="route-note-badge">Reforço da Maria Celeste (seta)</span>
+                      </td>
+                      <td class="route-tech">Jordan, Kamila, Joyce, Guilherme, Otávio, Emelly · Tarcísio, Brenda</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Ver. Antônio Machado Guimarães</span>
+                        <span class="route-note-badge">Equipe da Monsenhor Lyra (seta)</span>
+                      </td>
+                      <td class="route-tech">Marcone, Alícia, João</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="log-note-foot">
+            <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+            <div>
+              <strong>Fluxo das setas:</strong> à tarde, Marcone, Alícia e João seguem da Monsenhor Lyra para a Ver.
+              Antônio Machado Guimarães; Tarcísio e Brenda descem da Maria Celeste em reforço ao turno vespertino.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 09 · SEXTA-FEIRA 11/12 (ANOTAÇÕES)
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Sexta-feira · 11/12" data-section="Escala Diária">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">09 · Dia 04 · Transcrição das Anotações</p>
+                <h2>Sexta-feira, 11/12 — Escolas &amp; Responsáveis</h2>
+                <p class="lead">Seis escolas pela manhã e redistribuição das duplas nas três escolas da tarde.</p>
+              </div>
+              <span class="pill pill--brand">Sexta · 11/12</span>
+            </div>
+          </div>
+
+          <div class="route-grid">
+            <article class="route-block route-block--manha">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Manhã
+                </span>
+                <span class="route-block__count">6 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Jaime de Altavilla</span></td>
+                      <td class="route-tech">Guilherme, Otávio</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Ana Tereza de Jesus</span></td>
+                      <td class="route-tech">Anderson, Alícia</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. José Tavares de Castro</span></td>
+                      <td class="route-tech">Marcone, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Prof. Manoel Alves</span></td>
+                      <td class="route-tech">Joabes, Brenda</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Ronalco dos Anjos</span></td>
+                      <td class="route-tech">Tarcísio, Joyce</td>
+                    </tr>
+                    <tr>
+                      <td><span class="route-school">U.M.E. Senador Rui Palmeira</span></td>
+                      <td class="route-tech">Jordan, Kamila, João, Emelly</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="route-block route-block--tarde">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                  Tarde
+                </span>
+                <span class="route-block__count">3 escolas</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table">
+                  <thead>
+                    <tr>
+                      <th>Escola</th>
+                      <th>Responsáveis</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Lindauro Costa</span>
+                        <span class="route-note-badge">Setas de Jaime de Altavilla + José Tavares</span>
+                      </td>
+                      <td class="route-tech">Guilherme, Otávio · Marcone, Kristhofee</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Ronalco dos Anjos</span>
+                        <span class="route-note-badge">Reforço Ana Tereza + Manoel Alves</span>
+                      </td>
+                      <td class="route-tech">Tarcísio, Joyce · Anderson, Alícia · Joabes, Brenda</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="route-school">U.M.E. Senador Rui Palmeira</span>
+                        <span class="route-note-badge">Continuidade manhã → tarde</span>
+                      </td>
+                      <td class="route-tech">Jordan, Kamila, João, Emelly</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="log-note-foot">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+            <div>
+              <strong>Fechamento de sexta-feira:</strong> equipes de escolas apenas matutinas migram à tarde para
+              Lindauro Costa e Ronalco dos Anjos; Senador Rui Palmeira mantém o mesmo time nos dois turnos.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 10 · QUADRO INDIVIDUAL (QUARTA, QUINTA E SEXTA)
+           ============================================================ -->
+      <section class="slide slide--paper" data-title="Resumo por Colaborador" data-section="Anotações">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">10 · Visão por Pessoa</p>
+                <h2>Onde Cada Responsável Fica — Quarta, Quinta e Sexta</h2>
+                <p class="lead">Consulta rápida individual com as escolas de cada integrante nos três dias anotados.</p>
+              </div>
+              <span class="pill pill--brand">14 Colaboradores</span>
+            </div>
+          </div>
+
+          <div class="route-grid">
+            <article class="route-block route-block--manha">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+                  Equipe · Grupo 01
+                </span>
+                <span class="route-block__count">7 integrantes</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Responsável</th>
+                      <th>Quarta (09/12)</th>
+                      <th>Quinta (10/12)</th>
+                      <th>Sexta (11/12)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="matrix-name">Jordan</span><span class="matrix-role">Polo</span></td>
+                      <td>José Gonçalves</td>
+                      <td>Maria Tavares Pinto</td>
+                      <td>Senador Rui Palmeira</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Marcone</span><span class="matrix-role">Polo</span></td>
+                      <td>Júlio Damasceno</td>
+                      <td>Monsenhor Lyra → Ver. Antônio</td>
+                      <td>José Tavares → Lindauro Costa</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Joabes</span><span class="matrix-role">Van</span></td>
+                      <td>Pedro Soares</td>
+                      <td>Cap. Manoel Rego</td>
+                      <td>Manoel Alves → Ronalco</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Anderson</span><span class="matrix-role">Strada Branca</span></td>
+                      <td>Min. Augusto</td>
+                      <td>Cap. Manoel Rego</td>
+                      <td>Ana Tereza → Ronalco</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Tarcísio</span><span class="matrix-role">Strada Vermelha</span></td>
+                      <td>São Miguel (M)</td>
+                      <td>Maria Celeste → Maria Tavares</td>
+                      <td>Ronalco dos Anjos</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Guilherme</span><span class="matrix-role">Kangoo</span></td>
+                      <td>Campo Novo / João Leite</td>
+                      <td>Maria Tavares Pinto</td>
+                      <td>Jaime de Altavilla → Lindauro</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Kristhofee</span><span class="matrix-role">Polo</span></td>
+                      <td>Campo Novo / João Leite</td>
+                      <td>Cap. Manoel Rego</td>
+                      <td>José Tavares → Lindauro Costa</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="route-block route-block--tarde">
+              <div class="route-block__head">
+                <span class="route-block__turno">
+                  <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+                  Equipe · Grupo 02
+                </span>
+                <span class="route-block__count">7 integrantes</span>
+              </div>
+              <div class="route-table-wrap">
+                <table class="route-table matrix-table">
+                  <thead>
+                    <tr>
+                      <th>Responsável</th>
+                      <th>Quarta (09/12)</th>
+                      <th>Quinta (10/12)</th>
+                      <th>Sexta (11/12)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="matrix-name">Otávio</span><span class="matrix-role">Polo</span></td>
+                      <td>José Gonçalves</td>
+                      <td>Maria Tavares Pinto</td>
+                      <td>Jaime de Altavilla → Lindauro</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">João</span><span class="matrix-role">Polo</span></td>
+                      <td>Min. Augusto</td>
+                      <td>Monsenhor Lyra → Ver. Antônio</td>
+                      <td>Senador Rui Palmeira</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Alícia</span></td>
+                      <td>Pedro Soares</td>
+                      <td>Monsenhor Lyra → Ver. Antônio</td>
+                      <td>Ana Tereza → Ronalco</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Joyce</span></td>
+                      <td>Campo Novo / João Leite</td>
+                      <td>Maria Tavares Pinto</td>
+                      <td>Ronalco dos Anjos</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Brenda</span></td>
+                      <td>São Miguel (M)</td>
+                      <td>Maria Celeste → Maria Tavares</td>
+                      <td>Manoel Alves → Ronalco</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Kamila</span></td>
+                      <td>Júlio Damasceno</td>
+                      <td>Maria Tavares Pinto</td>
+                      <td>Senador Rui Palmeira</td>
+                    </tr>
+                    <tr>
+                      <td><span class="matrix-name">Emelly</span></td>
+                      <td>Min. Augusto</td>
+                      <td>Maria Tavares Pinto</td>
+                      <td>Senador Rui Palmeira</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 11 · ANOTAÇÕES DE ATENÇÃO & ROTINA DE CAMPO
+           ============================================================ -->
+      <section class="slide slide--white" data-title="Anotações & Protocolo" data-section="Operação">
+        <div class="wrap">
+          <div class="slide-head">
+            <div class="head-row">
+              <div>
+                <p class="kicker">11 · Pontos de Atenção</p>
+                <h2>Anotações de Campo &amp; Protocolo da Frota</h2>
+                <p class="lead">Registros críticos transcritos das folhas de WhatsApp e checklist diário das equipes.</p>
+              </div>
+              <span class="pill pill--amber">Alertas de Campo</span>
+            </div>
+          </div>
+
+          <div class="cols-2">
+            <article class="card pillar-card pillar-card--highlight">
+              <span class="icon-box icon-box--amber pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+              </span>
+              <h3>Anotações Críticas · Quarta (09/12)</h3>
+              <p><strong>José Gonçalves de Andrade:</strong> diretor encaminhou a demanda para a vice-secretária
+                (alinhar recepção na chegada).<br>
+                <strong>Pedro Soares dos Prazeres:</strong> escola distante (~52 km) — sair com folga.<br>
+                <strong>São Miguel:</strong> aplicação apenas pela manhã (não tem à tarde).</p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--brand pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+              </span>
+              <h3>Transições Manhã → Tarde (Qui &amp; Sex)</h3>
+              <p>Escolas com atendimento apenas matutino (<strong>Maria Celeste</strong> e <strong>Monsenhor Lyra</strong>
+                na quinta; <strong>Jaime de Altavilla</strong>, <strong>Ana Tereza</strong>, <strong>José Tavares</strong> e
+                <strong>Manoel Alves</strong> na sexta) têm equipes redirecionadas à tarde conforme setas.</p>
+            </article>
+          </div>
+
+          <div class="cols-2">
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--teal pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+              </span>
+              <h3>Checklist de Saída (Pousada Belvedere)</h3>
+              <p>Saída 60 min antes do início das provas; conferência dos 5 veículos (Van, Polo, Strada Branca, Strada
+                Vermelha e Kangoo), tablets carregados, roteadores/powerbanks e lista nominal por escola.</p>
+            </article>
+
+            <article class="card pillar-card">
+              <span class="icon-box icon-box--magenta pillar-icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+              </span>
+              <h3>Retorno, Sincronização &amp; Fechamento</h3>
+              <p>Check-in entre turnos (12h) para confirmar deslocamentos da tarde; ao encerrar o dia, devolução de
+                maletas na base, sincronização das provas e conferência integral dos equipamentos.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 12 · INDICADORES & FECHAMENTO
+           ============================================================ -->
+      <section class="slide slide--closing slide--dark" data-theme="dark" data-title="Indicadores & Fechamento"
+        data-section="Encerramento">
+        <span class="closing-glow" aria-hidden="true"></span>
+        <div class="wrap">
+          <div class="slide-head">
+            <p class="kicker">12 · Consolidação da Operação</p>
+            <h2>Resumo Semanal &amp; Metas de Logística</h2>
+            <p class="lead">Estrutura completa para garantir pontualidade, cobertura de 100% das escolas e retorno
+              seguro dos dados em Pão de Açúcar/AL.</p>
+          </div>
+
+          <div class="cols-3 decision-grid">
+            <article class="decision-card">
+              <span class="decision-num">5 VEÍCULOS · 2 POLOS</span>
+              <h3>Frota Organizada</h3>
+              <p>Van (Joabes), Polo 003 (Jordan) e Polo 004 (Marcone), Strada Branca (Anderson), Strada Vermelha
+                (Tharcísio) e Kangoo (Guilherme).</p>
+            </article>
+
+            <article class="decision-card">
+              <span class="decision-num">14 RESPONSÁVEIS</span>
+              <h3>Cobertura por Turno</h3>
+              <p>Alocação nominal em todas as escolas de Segunda (07/12), Quarta (09/12), Quinta (10/12) e Sexta
+                (11/12).</p>
+            </article>
+
+            <article class="decision-card">
+              <span class="decision-num">147 TURMAS (QUA–SEX)</span>
+              <h3>Execução Monitorada</h3>
+              <p>Escolas de grande porte com equipes reforçadas e transição coordenada entre turnos da manhã e tarde.</p>
+            </article>
+          </div>
+
+          <div class="closing-timeline">
+            <div class="closing-step">
+              <span class="closing-when">Antes da Saída</span>
+              <strong>Conferência na Base</strong>
+              <p>Validar veículo, rota, equipe escalada e carga dos tablets na Pousada Belvedere.</p>
+            </div>
+            <div class="closing-step">
+              <span class="closing-when">Intervalo 12h</span>
+              <strong>Transição de Turno</strong>
+              <p>Confirmar deslocamentos pelas setas de Quinta e Sexta antes do início da tarde.</p>
+            </div>
+            <div class="closing-step">
+              <span class="closing-when">Fim do Dia</span>
+              <strong>Sincronização &amp; Checklist</strong>
+              <p>Conferir retorno completo dos equipamentos e alinhar ajustes para o dia seguinte.</p>
+            </div>
+          </div>
+
+          <div class="closing-foot">
+            <div class="closing-brand-wrap">
+              <span class="closing-brand">INNOVEDU</span>
+              <span class="closing-brand-sub">Setor Operacional · Logística</span>
+            </div>
+            <p>Operação Pão de Açúcar/AL · 07/12 a 11/12/2026</p>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- ================================================================
+       CHROME FIXO · RODAPÉ / CONTROLES / PROGRESSO
+       ================================================================ -->
+  <div class="deck-footer">
+    <span class="deck-footer-note">InnovEdu · Logística Operacional — Pão de Açúcar/AL</span>
+    <div class="deck-controls">
+      <button class="deck-btn" id="deck-index-btn" type="button" aria-label="Abrir índice" title="Índice (I)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-grid"></use>
+        </svg>
+      </button>
+      <button class="deck-btn" id="deck-print-btn" type="button" aria-label="Imprimir apresentação" title="Imprimir (P)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-printer"></use>
+        </svg>
+      </button>
+      <button class="deck-btn" id="deck-fullscreen-btn" type="button" aria-label="Alternar tela cheia"
+        title="Tela cheia (F)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-expand"></use>
+        </svg>
+      </button>
+      <span class="deck-sep" aria-hidden="true"></span>
+      <button class="deck-btn deck-btn--nav" id="deck-prev" type="button" aria-label="Slide anterior"
+        title="Anterior (←)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-chevron-left"></use>
+        </svg>
+      </button>
+      <span class="deck-count" aria-live="polite"><span id="deck-current">01</span><span class="sep">/</span><span
+          id="deck-total">12</span></span>
+      <button class="deck-btn deck-btn--nav" id="deck-next" type="button" aria-label="Próximo slide"
+        title="Próximo (→)">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-chevron-right"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="deck-progress" aria-hidden="true"><span id="deck-progress-bar"></span></div>
+
+  <!-- ================================================================
+       ÍNDICE / ATALHOS
+       ================================================================ -->
+  <div class="deck-index" id="deck-index" aria-hidden="true">
+    <div class="deck-index-backdrop" data-close-index></div>
+    <div class="deck-index-panel" role="dialog" aria-modal="true" aria-label="Índice da apresentação">
+      <div class="deck-index-head">
+        <div>
+          <p class="kicker">Navegação</p>
+          <h3>Índice da logística</h3>
+        </div>
+        <button class="deck-index-close" type="button" data-close-index aria-label="Fechar índice">×</button>
+      </div>
+      <div class="deck-index-grid" id="deck-index-grid"></div>
+      <div class="deck-index-foot">
+        <span><kbd>←</kbd><kbd>→</kbd> navegar</span>
+        <span><kbd>F</kbd> tela cheia</span>
+        <span><kbd>I</kbd> índice</span>
+        <span><kbd>P</kbd> imprimir</span>
+        <span><kbd>Esc</kbd> fechar</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/webslides.js"></script>
+  <script src="assets/js/deck.js"></script>
+</body>
+
+</html>

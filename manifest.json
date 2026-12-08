@@ -1,0 +1,43 @@
+{
+  "name": "InnovEdu — Central de Recursos Operacionais (CRO)",
+  "short_name": "InnovEdu CRO",
+  "description": "Central de Recursos Operacionais do Setor Operacional InnovEdu: treinamento, planejamento, processos e logística.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D061A",
+  "theme_color": "#6B25D6",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Treinamento Interno",
+      "short_name": "Treinamento",
+      "url": "Setor Operacional - Treinamento - 2026-12-02/index.html"
+    },
+    {
+      "name": "Mapa das Escolas",
+      "short_name": "Mapa",
+      "url": "Setor Operacional - Treinamento - 2026-12-02/mapa/index.html"
+    },
+    {
+      "name": "Mapa Escolar",
+      "short_name": "Mapas",
+      "url": "maps/dist/index.html"
+    },
+    {
+      "name": "Logística Operacional",
+      "short_name": "Logística",
+      "url": "Setor Operacional - Logistica/index.html"
+    }
+  ]
+}

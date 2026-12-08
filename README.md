@@ -4,11 +4,10 @@
 
 **Central de Recursos Operacionais (CRO)** · Apresentações WebSlides para gestão de avaliações impressas e digitais
 
-[![Setor: Operacional](https://img.shields.io/badge/setor-operacional-blue.svg)](https://github.com/RONALDJORDAN/apreseta-o-operacional)
+[![Setor: Operacional](https://img.shields.io/badge/setor-operacional-blue.svg)](https://github.com/RONALDJORDAN/ronaldjordan.github.io)
 [![Ferramenta: WebSlides 1.5.0](https://img.shields.io/badge/WebSlides-1.5.0-6B25D6.svg)](https://webslides.tv/)
-[![Licença: MIT](https://img.shields.io/badge/licença-MIT-green.svg)](LICENSE)
-[![Status: ativo](https://img.shields.io/badge/status-ativo-brightgreen.svg)](https://github.com/RONALDJORDAN/apreseta-o-operacional)
-[![Última atualização](https://img.shields.io/badge/atualizado-Dez%2F2026-orange.svg)](https://github.com/RONALDJORDAN/apreseta-o-operacional/commits/main)
+[![Status: ativo](https://img.shields.io/badge/status-ativo-brightgreen.svg)](https://github.com/RONALDJORDAN/ronaldjordan.github.io)
+[![Última atualização](https://img.shields.io/badge/atualizado-Dez%2F2026-orange.svg)](https://github.com/RONALDJORDAN/ronaldjordan.github.io/commits/main)
 
 ---
 
@@ -40,9 +39,15 @@
 
 | Apresentação | Pasta | Slides | Descrição |
 |-------------|-------|--------|-----------|
-| **Treinamento Interno** | `Setor Operacional - Treinamento - 2026-12-02/` | 40 | POP, Diretrizes e Dúvidas, Mapeamento completo (dias + 19 escolas) |
-| **Planejamento Trimestral (POP)** | `Setor Operacional - POP - Apresentação - 2026-11-09/` | 17 | 5 pilares operacionais, POP detalhado, calendário |
-| **Mapa Interativo** | `Setor Operacional - Treinamento - 2026-12-02/mapa/` | 1 | Leaflet/OSM · 19 escolas numeradas · rotas da Pousada Belvedere · filtro/busca |
+| **Treinamento Interno** | `Setor Operacional - Treinamento - 2026-12-02/` | 45 | POP, Diretrizes e Dúvidas, Mapeamento completo (dias + 19 escolas) |
+| **Planejamento Trimestral (POP)** | `Setor Operacional - POP - Apresentação - 2026-11-09/` | 24 | 5 pilares operacionais, POP detalhado, calendário |
+| **POP — Documento** | `Setor Operacional - POP - Documento - 2026-12-03/` | — | Procedimentos Operacionais Padrão em formato de leitura |
+| **Planejamento Mensal** | `Setor Operacional - Planejamento Mensal - 2026-12-03/` | — | Ações, metas e rotina mensal da jornada operacional |
+| **Logística Operacional** | `Setor Operacional - Logistica/` | 9 | Frota, rotas, entregas e fechamento dos 4 dias de operação |
+| **Mapa Interativo** | `Setor Operacional - Treinamento - 2026-12-02/mapa/` | 1 | Leaflet/OSM · 19 escolas numeradas · filtro/busca · distâncias estimadas |
+| **Mapa Escolar (App)** | `maps/` (build em `maps/dist/`) | — | Vite/React/Leaflet · Alagoas/PDA · mapa, escolas e logística · dados gerados de `dados/escolas.json` |
+
+> A fonte única dos dados das escolas é [`dados/escolas.json`](dados/escolas.json). O `scripts/build_deck.py` valida os totais e gera o `mapa/dados.js` consumido pelo mapa interativo.
 
 ### Estrutura de cada pasta
 
@@ -66,7 +71,12 @@ Setor Operacional - <Nome> - AAAA-MM-DD/
 | Ação | Link |
 |------|------|
 | 🎓 **Abrir Treinamento Interno** | [Setor Operacional - Treinamento - 2026-12-02/index.html](Setor%20Operacional%20-%20Treinamento%20-%202026-12-02/index.html) |
+| 🗺️ **Abrir Mapa das Escolas** | [mapa/index.html](Setor%20Operacional%20-%20Treinamento%20-%202026-12-02/mapa/index.html) |
+| 📍 **Abrir Mapa Escolar (App)** | [maps/dist/index.html](maps/dist/index.html) · dev: `cd maps && npm install && npm run dev` |
 | 📅 **Abrir Planejamento Trimestral** | [Setor Operacional - POP - Apresentação - 2026-11-09/index.html](Setor%20Operacional%20-%20POP%20-%20Apresenta%C3%A7%C3%A3o%20-%202026-11-09/index.html) |
+| 🚚 **Abrir Logística Operacional** | [Setor Operacional - Logistica/index.html](Setor%20Operacional%20-%20Logistica/index.html) |
+| 📆 **Abrir Planejamento Mensal** | [Setor Operacional - Planejamento Mensal - 2026-12-03/index.html](Setor%20Operacional%20-%20Planejamento%20Mensal%20-%202026-12-03/index.html) |
+| 📄 **Abrir POP — Documento** | [Setor Operacional - POP - Documento - 2026-12-03/index.html](Setor%20Operacional%20-%20POP%20-%20Documento%20-%202026-12-03/index.html) |
 | 🏠 **Página inicial (CRO)** | [index.html](index.html) |
 
 > Abra os arquivos `.html` diretamente no Chrome/Edge/Firefox (`Ctrl+O` → selecione o arquivo).
@@ -80,19 +90,20 @@ Formação da equipe operacional para aplicação em campo nas escolas de **Pão
 
 | Módulo | Tema | Slides |
 |--------|------|--------|
-| **Módulo 1** | Processos Operacionais Padrão (POP) | 10 |
-| **Módulo 2** | Diretrizes e Dúvidas | 2 |
-| **Módulo 3** | Mapeamento de Escolas / Logística | 28 |
+| **Abertura** | Capa e visão geral | 2 |
+| **Módulo 1** | Processos Operacionais Padrão (POP) | 11 |
+| **Módulo 2** | Diretrizes e Dúvidas | 8 |
+| **Módulo 3** | Mapeamento de Escolas / Logística | 24 |
 |  | &nbsp;&nbsp;3.1–3.4 Dias (07, 09, 10, 11/12) | 4 |
-|  | &nbsp;&nbsp;3.5–3.23 Escolas (19 páginas c/ mapa/rota) | 19 |
+|  | &nbsp;&nbsp;3.5–3.23 Escolas (19 páginas c/ mapa/distância) | 19 |
 |  | &nbsp;&nbsp;Capa M3 | 1 |
-|  | &nbsp;&nbsp;Fechamento | 1 |
+| **Total** |  | **45** |
 
-**Cobertura:** 19 escolas · 147 turmas · 3.078 alunos · 4 dias de aplicação (07, 09, 10, 11/12) · Mapa interativo com rotas da Pousada Belvedere
+**Cobertura:** 19 escolas · 147 turmas · 3.078 alunos · 4 dias de aplicação (07, 09, 10, 11/12) · Mapa interativo com distâncias e tempos estimados a partir da Pousada Belvedere
 
-**Mapa do Módulo 1 (10 páginas):** 1.1 O que vamos fazer e onde · 1.2 Kit do técnico · 1.3 Responsabilidades do técnico Innov · 1.4 Pré-avaliação · 1.5 Durante a avaliação · 1.6 Pós-avaliação · 1.7 Envio obrigatório dos dados · 1.8 Comunicação e ocorrências · 1.9 Checklist · 1.10 Erros que não podemos cometer.
+**Mapa do Módulo 1 (11 páginas):** Capa do módulo · 1.1 O que vamos fazer e onde · 1.2 Kit do técnico · 1.3 Responsabilidades do técnico Innov · 1.4 Pré-avaliação · 1.5 Durante a avaliação · 1.6 Pós-avaliação · 1.7 Envio obrigatório dos dados · 1.8 Comunicação e ocorrências · 1.9 Checklist · 1.10 Erros que não podemos cometer.
 
-**Mapa do Módulo 3 (28 páginas):** Capa · 3.1 Dia 1 (07/12) · 3.2 Dia 2 (09/12) · 3.3 Dia 3 (10/12) · 3.4 Dia 4 (11/12) — cada dia com tabelas separadas **Manhã / Tarde** e técnicos responsáveis · 3.5–3.23 uma página por escola (19) com mapa Google Maps incorporado, rota da Pousada Belvedere, distância, tempo e equipe.
+**Mapa do Módulo 3 (24 páginas):** Capa · 3.1 Dia 1 (07/12) · 3.2 Dia 2 (09/12) · 3.3 Dia 3 (10/12) · 3.4 Dia 4 (11/12) — cada dia com tabelas separadas **Manhã / Tarde** e técnicos responsáveis · 3.5–3.23 uma página por escola (19) com mapa Google Maps incorporado, distância, tempo e equipe.
 
 ---
 
@@ -106,6 +117,26 @@ Visão operacional completa do Setor Operacional da InnovEdu.
 | **3. Laboratórios Móveis** | Montagem, configuração, entrega, suporte presencial/bancada |
 | **4. Suporte Tecnológico** | Intervenções de sistema, desenvolvimento sob demanda |
 | **5. Atendimento Municipal** | Canal direto, triagem de chamados, relatórios e BI |
+
+---
+
+### 🚚 Logística Operacional — 07, 09, 10 e 11/12
+Planejamento da frota e das entregas nos polos 003 e 004.
+
+| Dia | Foco |
+|-----|------|
+| **Segunda · 07/12** | Alinhamento, conferência de kits e preparação das cargas |
+| **Quarta · 09/12** | Operação de campo, entregas e suporte às escolas |
+| **Quinta · 10/12** | Conferência, devoluções e ajustes de rota |
+| **Sexta · 11/12** | Expedição final, prestação de contas e relatório |
+
+**Frota:** 5 veículos (Van Master, Van Polo 004, Strada Branca, Strada Vermelha e Kangoo) · 9 colaboradores em campo · Coordenação: Jordan Ronald (Polo 003) e Marcone (Polo 004).
+
+---
+
+### 📆 Planejamento Mensal e POP — Documento
+- **Planejamento Mensal:** ações, metas e rotina da jornada operacional.
+- **POP — Documento:** Procedimentos Operacionais Padrão em formato de leitura contínua.
 
 ---
 
@@ -125,6 +156,8 @@ python scripts/build_deck.py --watch
 ```
 
 > A ordem dos slides = ordem alfabética dos arquivos em `sections/`. Para reordenar, renomeie (ex.: `03-...` → `30-...`).
+>
+> Os dados das escolas ficam em `dados/escolas.json`. O build valida os totais e regenera o `mapa/dados.js`; não edite esse arquivo manualmente.
 
 ---
 
@@ -155,11 +188,12 @@ python scripts/build_deck.py --watch
 
 | O que | Onde |
 |-------|------|
-| **Cores / Tokens** | `assets/css/deck.css` → seção `:root` |
-| **Textos (POP)** | Edite direto no `index.html` das `<section>` |
+| **Cores / Tokens** | `assets/css/deck.css` → seção `:root` (um arquivo por deck) |
+| **Dados das escolas** | `dados/escolas.json` (fonte única) + `python scripts/build_deck.py` |
+| **Textos (decks em arquivo único)** | Edite direto no `index.html` das `<section>` |
 | **Textos (Treinamento)** | Edite `sections/NN-nome.html` + `python scripts/build_deck.py` |
-| **Favicon** | Substitua `assets/img/favicon.svg` |
-| **Ordem slides (POP)** | Mova blocos `<section>` dentro de `<article id="webslides">` |
+| **Favicon** | Substitua `assets/img/favicon.svg` (ou `assets/favicon.svg` na home) |
+| **Ordem slides (POP/Logística)** | Mova blocos `<section>` dentro de `<article id="webslides">` |
 | **Ordem slides (Treinamento)** | Renomeie arquivos em `sections/` + build |
 
 ---
@@ -168,7 +202,8 @@ python scripts/build_deck.py --watch
 
 | Versão | Data | Alterações |
 |--------|------|------------|
-| `1.5.0` | Dez/2026 | **Módulo 3 completo:** 4 páginas de dia (manhã/tarde + técnicos) + 19 páginas por escola com mapa/rota/distância/tempo + pasta `mapa/` com mapa interativo Leaflet (19 marcadores numerados, rotas da Pousada Belvedere, filtro/busca). Coordenadas validadas em 2+ fontes (BuscaEscola, Cidades.io, OSM, Google Maps). |
+| `1.6.0` | Dez/2026 | **Correções e consolidação:** fonte única `dados/escolas.json` + geração de `mapa/dados.js`; mapa com distâncias estimadas e traçado simplificado; homepage com 5 recursos, capas em `<img>`, canonical/OG corrigidos, manifesto PWA e âncora `#recursos`; Logística alinhada aos dias 07/09/10/11, frota corrigida (5 veículos), numeração e conteúdo revisados; README atualizado. |
+| `1.5.0` | Dez/2026 | **Módulo 3 completo:** 4 páginas de dia (manhã/tarde + técnicos) + 19 páginas por escola com mapa/distância/tempo + pasta `mapa/` com mapa interativo Leaflet (19 marcadores numerados, distâncias estimadas a partir da Pousada Belvedere, filtro/busca). Coordenadas validadas em 2+ fontes (BuscaEscola, Cidades.io, OSM, Google Maps). |
 | `1.4.0` | Dez/2026 | Módulo 1 reestruturado em 10 páginas: responsabilidades do técnico, envio obrigatório dos dados, comunicação e checklist |
 | `1.3.0` | Dez/2026 | Módulo 1 do treinamento desdobrado em 8 páginas (POP, tablets, aplicação) |
 | `1.2.0` | Dez/2026 | Treinamento organizado em seções (`sections/`) com script de build |
